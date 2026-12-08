@@ -1,0 +1,15 @@
+# Навмисно некоректні дані для демонстрації SHACL-валідації
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix res: <https://kms.lnu.edu.ua/fenyn/res#> .
+@prefix id:  <https://kms.lnu.edu.ua/fenyn/res/id/> .
+
+id:wt-x99 a res:WindTurbine ;            # немає моделі, потужність поза діапазоном,
+    res:ratedPowerKW 25000.0 ;            # станція не вказана
+    res:stateOfHealth 120.0 .             # стан більше 100 %
+
+id:m-x99 a res:Measurement ;             # немає датчика й одиниці,
+    res:value "дуже багато" ;             # значення — рядок замість числа
+    res:observedAt "2026-11-10T09:00:00"^^xsd:dateTime .
+
+id:ev-x99 res:affects id:wt-k01 ;        # критичність 7 (> 5), немає часу
+    res:severity 7 .

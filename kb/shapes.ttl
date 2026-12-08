@@ -1,0 +1,43 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res:  <https://kms.lnu.edu.ua/fenyn/res#> .
+@prefix shp:  <https://kms.lnu.edu.ua/fenyn/res/shapes#> .
+
+# S1. Вітрова турбіна: модель, потужність у допустимому діапазоні, рівно одна станція
+shp:WindTurbineShape a sh:NodeShape ;
+    sh:targetClass res:WindTurbine ;
+    sh:property [ sh:path res:model ; sh:datatype xsd:string ;
+                  sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Турбіна повинна мати рівно одну модель (рядок)"@uk ] ;
+    sh:property [ sh:path res:ratedPowerKW ; sh:datatype xsd:decimal ;
+                  sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:minInclusive 100 ; sh:maxInclusive 15000 ;
+                  sh:message "Номінальна потужність — одне значення від 100 до 15000 кВт"@uk ] ;
+    sh:property [ sh:path res:installedAt ; sh:class res:WindFarm ;
+                  sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Турбіна має бути встановлена рівно на одній ВЕС"@uk ] ;
+    sh:property [ sh:path res:stateOfHealth ; sh:datatype xsd:decimal ;
+                  sh:minInclusive 0 ; sh:maxInclusive 100 ;
+                  sh:message "Технічний стан — від 0 до 100 %"@uk ] .
+
+# S2. Вимірювання: рівно один датчик, числове значення, одиниця, час
+shp:MeasurementShape a sh:NodeShape ;
+    sh:targetClass res:Measurement ;
+    sh:property [ sh:path res:measuredBy ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Вимірювання повинно мати рівно один датчик"@uk ] ;
+    sh:property [ sh:path res:value ; sh:datatype xsd:decimal ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Вимірювання повинно мати одне числове значення"@uk ] ;
+    sh:property [ sh:path res:unit ; sh:datatype xsd:string ; sh:minCount 1 ;
+                  sh:message "Не вказано одиницю вимірювання"@uk ] ;
+    sh:property [ sh:path res:observedAt ; sh:datatype xsd:dateTime ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Час вимірювання має бути одним значенням xsd:dateTime"@uk ] .
+
+# S3. Подія: критичність 1–5, хоча б одне обладнання
+shp:EventShape a sh:NodeShape ;
+    sh:targetSubjectsOf res:affects ;
+    sh:property [ sh:path res:severity ; sh:datatype xsd:integer ;
+                  sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 1 ; sh:maxInclusive 5 ;
+                  sh:message "Критичність — одне ціле число від 1 до 5"@uk ] ;
+    sh:property [ sh:path res:occurredAt ; sh:datatype xsd:dateTime ; sh:minCount 1 ;
+                  sh:message "Не вказано час події"@uk ] .

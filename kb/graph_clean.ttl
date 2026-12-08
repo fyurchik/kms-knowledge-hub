@@ -1,0 +1,4134 @@
+@prefix id: <https://kms.lnu.edu.ua/fenyn/res/id/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res: <https://kms.lnu.edu.ua/fenyn/res#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+id:ev-0052 a res:CurtailmentEvent,
+        res:Event ;
+    rdfs:label "Обмеження генерації (wt-r06)"@uk ;
+    res:affects id:wt-r06 ;
+    res:durationH 2.0 ;
+    res:occurredAt "2026-10-21T13:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0053 a res:CurtailmentEvent,
+        res:Event ;
+    rdfs:label "Обмеження генерації (wt-u04)"@uk ;
+    res:affects id:wt-u04 ;
+    res:durationH 3.0 ;
+    res:occurredAt "2026-10-03T13:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0054 a res:CurtailmentEvent,
+        res:Event ;
+    rdfs:label "Обмеження генерації (wt-u02)"@uk ;
+    res:affects id:wt-u02 ;
+    res:durationH 3.0 ;
+    res:occurredAt "2026-07-11T13:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0055 a res:CurtailmentEvent,
+        res:Event ;
+    rdfs:label "Обмеження генерації (wt-r07)"@uk ;
+    res:affects id:wt-r07 ;
+    res:durationH 2.0 ;
+    res:occurredAt "2026-04-05T13:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0056 a res:CurtailmentEvent,
+        res:Event ;
+    rdfs:label "Обмеження генерації (wt-u01)"@uk ;
+    res:affects id:wt-u01 ;
+    res:durationH 2.0 ;
+    res:occurredAt "2026-09-23T13:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:fc-sp-berehove-20261111 a res:Forecast ;
+    rdfs:label "Прогноз СЕС «Берегове» 11.11.2026"@uk ;
+    res:basedOn id:wd-sp-berehove-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:sp-berehove ;
+    res:forecastMWh 68.6 .
+
+id:fc-sp-halych-20261111 a res:Forecast ;
+    rdfs:label "Прогноз СЕС «Галич-1» 11.11.2026"@uk ;
+    res:basedOn id:wd-sp-halych-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:sp-halych ;
+    res:forecastMWh 99.0 .
+
+id:fc-sp-kolomyia-20261111 a res:Forecast ;
+    rdfs:label "Прогноз СЕС «Коломия» 11.11.2026"@uk ;
+    res:basedOn id:wd-sp-kolomyia-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:sp-kolomyia ;
+    res:forecastMWh 73.3 .
+
+id:fc-sp-mukachevo-20261111 a res:Forecast ;
+    rdfs:label "Прогноз СЕС «Мукачево» 11.11.2026"@uk ;
+    res:basedOn id:wd-sp-mukachevo-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:sp-mukachevo ;
+    res:forecastMWh 57.7 .
+
+id:fc-sp-sniatyn-20261111 a res:Forecast ;
+    rdfs:label "Прогноз СЕС «Снятин» 11.11.2026"@uk ;
+    res:basedOn id:wd-sp-sniatyn-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:sp-sniatyn ;
+    res:forecastMWh 108.3 .
+
+id:fc-wf-karpatska-20261111 a res:Forecast ;
+    rdfs:label "Прогноз ВЕС «Карпатська» 11.11.2026"@uk ;
+    res:basedOn id:wd-wf-karpatska-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:wf-karpatska ;
+    res:forecastMWh 556.1 .
+
+id:fc-wf-rakhiv-20261111 a res:Forecast ;
+    rdfs:label "Прогноз ВЕС «Рахівська» 11.11.2026"@uk ;
+    res:basedOn id:wd-wf-rakhiv-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:wf-rakhiv ;
+    res:forecastMWh 280.9 .
+
+id:fc-wf-sambir-20261111 a res:Forecast ;
+    rdfs:label "Прогноз ВЕС «Самбірська» 11.11.2026"@uk ;
+    res:basedOn id:wd-wf-sambir-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:wf-sambir ;
+    res:forecastMWh 242.3 .
+
+id:fc-wf-skole-20261111 a res:Forecast ;
+    rdfs:label "Прогноз ВЕС «Сколівська» 11.11.2026"@uk ;
+    res:basedOn id:wd-wf-skole-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:wf-skole ;
+    res:forecastMWh 220.0 .
+
+id:fc-wf-uzhok-20261111 a res:Forecast ;
+    rdfs:label "Прогноз ВЕС «Ужоцька» 11.11.2026"@uk ;
+    res:basedOn id:wd-wf-uzhok-20261111 ;
+    res:forecastDate "2026-11-11"^^xsd:date ;
+    res:forecastFor id:wf-uzhok ;
+    res:forecastMWh 152.7 .
+
+id:m-0001 a res:Measurement ;
+    rdfs:label "Вимірювання m-0001 (tmp-k01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 66.9 .
+
+id:m-0002 a res:Measurement ;
+    rdfs:label "Вимірювання m-0002 (tmp-k01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 52.7 .
+
+id:m-0003 a res:Measurement ;
+    rdfs:label "Вимірювання m-0003 (tmp-k02, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k02 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 71.6 .
+
+id:m-0004 a res:Measurement ;
+    rdfs:label "Вимірювання m-0004 (tmp-k02, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k02 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 88.5 .
+
+id:m-0005 a res:Measurement ;
+    rdfs:label "Вимірювання m-0005 (tmp-k03, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k03 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 64.7 .
+
+id:m-0006 a res:Measurement ;
+    rdfs:label "Вимірювання m-0006 (tmp-k03, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k03 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 72.1 .
+
+id:m-0007 a res:Measurement ;
+    rdfs:label "Вимірювання m-0007 (tmp-k04, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k04 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 64.4 .
+
+id:m-0008 a res:Measurement ;
+    rdfs:label "Вимірювання m-0008 (tmp-k04, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k04 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 48.0 .
+
+id:m-0009 a res:Measurement ;
+    rdfs:label "Вимірювання m-0009 (tmp-k05, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k05 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 58.0 .
+
+id:m-0010 a res:Measurement ;
+    rdfs:label "Вимірювання m-0010 (tmp-k05, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k05 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 48.6 .
+
+id:m-0011 a res:Measurement ;
+    rdfs:label "Вимірювання m-0011 (tmp-k06, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k06 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 76.8 .
+
+id:m-0012 a res:Measurement ;
+    rdfs:label "Вимірювання m-0012 (tmp-k06, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k06 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 75.2 .
+
+id:m-0013 a res:Measurement ;
+    rdfs:label "Вимірювання m-0013 (tmp-k07, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k07 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 73.8 .
+
+id:m-0014 a res:Measurement ;
+    rdfs:label "Вимірювання m-0014 (tmp-k07, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k07 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 57.5 .
+
+id:m-0015 a res:Measurement ;
+    rdfs:label "Вимірювання m-0015 (tmp-k08, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-k08 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 49.8 .
+
+id:m-0016 a res:Measurement ;
+    rdfs:label "Вимірювання m-0016 (tmp-k08, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-k08 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 75.2 .
+
+id:m-0017 a res:Measurement ;
+    rdfs:label "Вимірювання m-0017 (tmp-s01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-s01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 77.4 .
+
+id:m-0018 a res:Measurement ;
+    rdfs:label "Вимірювання m-0018 (tmp-s01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-s01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 50.7 .
+
+id:m-0019 a res:Measurement ;
+    rdfs:label "Вимірювання m-0019 (tmp-s02, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-s02 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 63.1 .
+
+id:m-0020 a res:Measurement ;
+    rdfs:label "Вимірювання m-0020 (tmp-s02, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-s02 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 50.1 .
+
+id:m-0021 a res:Measurement ;
+    rdfs:label "Вимірювання m-0021 (tmp-s03, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-s03 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 71.6 .
+
+id:m-0022 a res:Measurement ;
+    rdfs:label "Вимірювання m-0022 (tmp-s03, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-s03 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 71.7 .
+
+id:m-0023 a res:Measurement ;
+    rdfs:label "Вимірювання m-0023 (tmp-s04, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-s04 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 52.0 .
+
+id:m-0024 a res:Measurement ;
+    rdfs:label "Вимірювання m-0024 (tmp-s04, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-s04 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 62.7 .
+
+id:m-0025 a res:Measurement ;
+    rdfs:label "Вимірювання m-0025 (tmp-s05, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-s05 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 65.0 .
+
+id:m-0026 a res:Measurement ;
+    rdfs:label "Вимірювання m-0026 (tmp-s05, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-s05 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 56.2 .
+
+id:m-0027 a res:Measurement ;
+    rdfs:label "Вимірювання m-0027 (tmp-s06, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-s06 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 75.0 .
+
+id:m-0028 a res:Measurement ;
+    rdfs:label "Вимірювання m-0028 (tmp-s06, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-s06 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 61.1 .
+
+id:m-0029 a res:Measurement ;
+    rdfs:label "Вимірювання m-0029 (tmp-u01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-u01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 54.6 .
+
+id:m-0030 a res:Measurement ;
+    rdfs:label "Вимірювання m-0030 (tmp-u01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-u01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 64.7 .
+
+id:m-0031 a res:Measurement ;
+    rdfs:label "Вимірювання m-0031 (tmp-u02, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-u02 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 70.6 .
+
+id:m-0032 a res:Measurement ;
+    rdfs:label "Вимірювання m-0032 (tmp-u02, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-u02 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 54.2 .
+
+id:m-0033 a res:Measurement ;
+    rdfs:label "Вимірювання m-0033 (tmp-u03, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-u03 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 57.7 .
+
+id:m-0034 a res:Measurement ;
+    rdfs:label "Вимірювання m-0034 (tmp-u03, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-u03 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 78.8 .
+
+id:m-0035 a res:Measurement ;
+    rdfs:label "Вимірювання m-0035 (tmp-u04, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-u04 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 68.1 .
+
+id:m-0036 a res:Measurement ;
+    rdfs:label "Вимірювання m-0036 (tmp-u04, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-u04 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 61.6 .
+
+id:m-0037 a res:Measurement ;
+    rdfs:label "Вимірювання m-0037 (tmp-u05, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-u05 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 64.0 .
+
+id:m-0038 a res:Measurement ;
+    rdfs:label "Вимірювання m-0038 (tmp-u05, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-u05 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 51.8 .
+
+id:m-0039 a res:Measurement ;
+    rdfs:label "Вимірювання m-0039 (tmp-u06, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-u06 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 55.0 .
+
+id:m-0040 a res:Measurement ;
+    rdfs:label "Вимірювання m-0040 (tmp-u06, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-u06 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 58.5 .
+
+id:m-0041 a res:Measurement ;
+    rdfs:label "Вимірювання m-0041 (tmp-sk01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 66.2 .
+
+id:m-0042 a res:Measurement ;
+    rdfs:label "Вимірювання m-0042 (tmp-sk01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 55.1 .
+
+id:m-0043 a res:Measurement ;
+    rdfs:label "Вимірювання m-0043 (tmp-sk02, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk02 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 54.8 .
+
+id:m-0044 a res:Measurement ;
+    rdfs:label "Вимірювання m-0044 (tmp-sk02, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk02 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 50.2 .
+
+id:m-0045 a res:Measurement ;
+    rdfs:label "Вимірювання m-0045 (tmp-sk03, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk03 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 67.6 .
+
+id:m-0046 a res:Measurement ;
+    rdfs:label "Вимірювання m-0046 (tmp-sk03, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk03 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 55.1 .
+
+id:m-0047 a res:Measurement ;
+    rdfs:label "Вимірювання m-0047 (tmp-sk04, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk04 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 76.1 .
+
+id:m-0048 a res:Measurement ;
+    rdfs:label "Вимірювання m-0048 (tmp-sk04, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk04 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 74.6 .
+
+id:m-0049 a res:Measurement ;
+    rdfs:label "Вимірювання m-0049 (tmp-sk05, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk05 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 50.2 .
+
+id:m-0050 a res:Measurement ;
+    rdfs:label "Вимірювання m-0050 (tmp-sk05, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk05 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 55.4 .
+
+id:m-0051 a res:Measurement ;
+    rdfs:label "Вимірювання m-0051 (tmp-sk06, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk06 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 68.7 .
+
+id:m-0052 a res:Measurement ;
+    rdfs:label "Вимірювання m-0052 (tmp-sk06, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk06 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 54.6 .
+
+id:m-0053 a res:Measurement ;
+    rdfs:label "Вимірювання m-0053 (tmp-sk07, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk07 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 52.1 .
+
+id:m-0054 a res:Measurement ;
+    rdfs:label "Вимірювання m-0054 (tmp-sk07, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk07 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 77.0 .
+
+id:m-0055 a res:Measurement ;
+    rdfs:label "Вимірювання m-0055 (tmp-sk08, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-sk08 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 65.7 .
+
+id:m-0056 a res:Measurement ;
+    rdfs:label "Вимірювання m-0056 (tmp-sk08, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-sk08 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 62.7 .
+
+id:m-0057 a res:Measurement ;
+    rdfs:label "Вимірювання m-0057 (tmp-r01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 72.3 .
+
+id:m-0058 a res:Measurement ;
+    rdfs:label "Вимірювання m-0058 (tmp-r01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 73.0 .
+
+id:m-0059 a res:Measurement ;
+    rdfs:label "Вимірювання m-0059 (tmp-r02, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r02 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 53.9 .
+
+id:m-0060 a res:Measurement ;
+    rdfs:label "Вимірювання m-0060 (tmp-r02, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r02 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 51.0 .
+
+id:m-0061 a res:Measurement ;
+    rdfs:label "Вимірювання m-0061 (tmp-r03, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r03 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 61.4 .
+
+id:m-0062 a res:Measurement ;
+    rdfs:label "Вимірювання m-0062 (tmp-r03, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r03 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 61.1 .
+
+id:m-0063 a res:Measurement ;
+    rdfs:label "Вимірювання m-0063 (tmp-r04, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r04 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 62.5 .
+
+id:m-0064 a res:Measurement ;
+    rdfs:label "Вимірювання m-0064 (tmp-r04, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r04 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 70.6 .
+
+id:m-0065 a res:Measurement ;
+    rdfs:label "Вимірювання m-0065 (tmp-r05, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r05 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 68.9 .
+
+id:m-0066 a res:Measurement ;
+    rdfs:label "Вимірювання m-0066 (tmp-r05, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r05 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 78.5 .
+
+id:m-0067 a res:Measurement ;
+    rdfs:label "Вимірювання m-0067 (tmp-r06, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r06 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 51.1 .
+
+id:m-0068 a res:Measurement ;
+    rdfs:label "Вимірювання m-0068 (tmp-r06, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r06 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 60.5 .
+
+id:m-0069 a res:Measurement ;
+    rdfs:label "Вимірювання m-0069 (tmp-r07, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r07 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 58.5 .
+
+id:m-0070 a res:Measurement ;
+    rdfs:label "Вимірювання m-0070 (tmp-r07, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r07 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 74.7 .
+
+id:m-0071 a res:Measurement ;
+    rdfs:label "Вимірювання m-0071 (tmp-r08, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:tmp-r08 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 55.7 .
+
+id:m-0072 a res:Measurement ;
+    rdfs:label "Вимірювання m-0072 (tmp-r08, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:tmp-r08 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 53.9 .
+
+id:m-0073 a res:Measurement ;
+    rdfs:label "Вимірювання m-0073 (anm-k01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:anm-k01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 15.4 .
+
+id:m-0074 a res:Measurement ;
+    rdfs:label "Вимірювання m-0074 (anm-k01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:anm-k01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 14.9 .
+
+id:m-0075 a res:Measurement ;
+    rdfs:label "Вимірювання m-0075 (anm-s01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:anm-s01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 11.8 .
+
+id:m-0076 a res:Measurement ;
+    rdfs:label "Вимірювання m-0076 (anm-s01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:anm-s01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 11.2 .
+
+id:m-0077 a res:Measurement ;
+    rdfs:label "Вимірювання m-0077 (anm-u01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:anm-u01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 25.4 .
+
+id:m-0078 a res:Measurement ;
+    rdfs:label "Вимірювання m-0078 (anm-u01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:anm-u01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 15.3 .
+
+id:m-0079 a res:Measurement ;
+    rdfs:label "Вимірювання m-0079 (pyr-h01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:pyr-h01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 591.0 .
+
+id:m-0080 a res:Measurement ;
+    rdfs:label "Вимірювання m-0080 (pyr-h01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:pyr-h01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 588.0 .
+
+id:m-0081 a res:Measurement ;
+    rdfs:label "Вимірювання m-0081 (pyr-kl01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:pyr-kl01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 431.0 .
+
+id:m-0082 a res:Measurement ;
+    rdfs:label "Вимірювання m-0082 (pyr-kl01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:pyr-kl01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 200.0 .
+
+id:m-0083 a res:Measurement ;
+    rdfs:label "Вимірювання m-0083 (pyr-m01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:pyr-m01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 175.0 .
+
+id:m-0084 a res:Measurement ;
+    rdfs:label "Вимірювання m-0084 (pyr-m01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:pyr-m01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 483.0 .
+
+id:m-0085 a res:Measurement ;
+    rdfs:label "Вимірювання m-0085 (anm-sk01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:anm-sk01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 27.0 .
+
+id:m-0086 a res:Measurement ;
+    rdfs:label "Вимірювання m-0086 (anm-sk01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:anm-sk01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 23.6 .
+
+id:m-0087 a res:Measurement ;
+    rdfs:label "Вимірювання m-0087 (anm-r01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:anm-r01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 26.3 .
+
+id:m-0088 a res:Measurement ;
+    rdfs:label "Вимірювання m-0088 (anm-r01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:anm-r01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 25.5 .
+
+id:m-0089 a res:Measurement ;
+    rdfs:label "Вимірювання m-0089 (pyr-sn01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:pyr-sn01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 584.0 .
+
+id:m-0090 a res:Measurement ;
+    rdfs:label "Вимірювання m-0090 (pyr-sn01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:pyr-sn01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 271.0 .
+
+id:m-0091 a res:Measurement ;
+    rdfs:label "Вимірювання m-0091 (pyr-b01, 2026-11-09 06:00)"@uk ;
+    res:measuredBy id:pyr-b01 ;
+    res:observedAt "2026-11-09T06:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 235.0 .
+
+id:m-0092 a res:Measurement ;
+    rdfs:label "Вимірювання m-0092 (pyr-b01, 2026-11-09 12:00)"@uk ;
+    res:measuredBy id:pyr-b01 ;
+    res:observedAt "2026-11-09T12:00:00"^^xsd:dateTime ;
+    res:unit "Вт/м²" ;
+    res:value 358.0 .
+
+id:mw-0001 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Ремонт редуктора K-02, 2026-11-09"@uk ;
+    res:costEUR 8400.0 ;
+    res:performedBy id:emp-kovalchuk ;
+    res:startedAt "2026-11-09T14:30:00"^^xsd:dateTime ;
+    res:targets id:wt-k02 ;
+    res:triggeredBy id:ev-0001 ;
+    res:usesPart id:part-bearing,
+        id:part-filter,
+        id:part-oil .
+
+id:mw-0002 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Заміна модуля інвертора H-02, 2026-11-07"@uk ;
+    res:costEUR 3650.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-11-07T13:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h02 ;
+    res:triggeredBy id:ev-0003 ;
+    res:usesPart id:part-fuse,
+        id:part-igbt .
+
+id:mw-0003 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегрів генератора (wt-r05), 2026-08-08"@uk ;
+    res:costEUR 1420.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-08-08T03:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r05 ;
+    res:triggeredBy id:ev-0005 ;
+    res:usesPart id:part-brush,
+        id:part-fan .
+
+id:mw-0004 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: знос підшипника редуктора (wt-r05), 2026-03-08"@uk ;
+    res:costEUR 2830.0 ;
+    res:performedBy id:emp-popovych ;
+    res:startedAt "2026-03-08T06:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r05 ;
+    res:triggeredBy id:ev-0007 ;
+    res:usesPart id:part-bearing,
+        id:part-oil .
+
+id:mw-0005 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: несправність приводу кута атаки (wt-r04), 2026-09-29"@uk ;
+    res:costEUR 4350.0 ;
+    res:performedBy id:emp-popovych ;
+    res:startedAt "2026-09-29T19:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r04 ;
+    res:triggeredBy id:ev-0009 ;
+    res:usesPart id:part-pitch .
+
+id:mw-0006 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова датчика температури (wt-u03), 2026-07-04"@uk ;
+    res:costEUR 675.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-07-04T23:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u03 ;
+    res:triggeredBy id:ev-0011 ;
+    res:usesPart id:part-sensor .
+
+id:mw-0007 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова igbt-модуля (inv-b05), 2026-06-09"@uk ;
+    res:costEUR 1650.0 ;
+    res:performedBy id:emp-popovych ;
+    res:startedAt "2026-06-09T02:00:00"^^xsd:dateTime ;
+    res:targets id:inv-b05 ;
+    res:triggeredBy id:ev-0013 ;
+    res:usesPart id:part-igbt .
+
+id:mw-0008 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегорання запобіжника dc (inv-b03), 2026-10-04"@uk ;
+    res:costEUR 920.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-10-04T14:00:00"^^xsd:dateTime ;
+    res:targets id:inv-b03 ;
+    res:triggeredBy id:ev-0015 ;
+    res:usesPart id:part-cable,
+        id:part-fuse .
+
+id:mw-0009 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегрів генератора (wt-r02), 2026-09-23"@uk ;
+    res:costEUR 1370.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-09-23T15:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r02 ;
+    res:triggeredBy id:ev-0017 ;
+    res:usesPart id:part-brush,
+        id:part-fan .
+
+id:mw-0010 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: знос підшипника редуктора (wt-k08), 2026-09-05"@uk ;
+    res:costEUR 3530.0 ;
+    res:performedBy id:emp-danyliuk ;
+    res:startedAt "2026-09-05T20:00:00"^^xsd:dateTime ;
+    res:targets id:wt-k08 ;
+    res:triggeredBy id:ev-0019 ;
+    res:usesPart id:part-bearing,
+        id:part-oil .
+
+id:mw-0011 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: несправність приводу кута атаки (wt-k05), 2026-02-22"@uk ;
+    res:costEUR 4150.0 ;
+    res:performedBy id:emp-savchuk ;
+    res:startedAt "2026-02-22T12:00:00"^^xsd:dateTime ;
+    res:targets id:wt-k05 ;
+    res:triggeredBy id:ev-0021 ;
+    res:usesPart id:part-pitch .
+
+id:mw-0012 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова датчика температури (wt-r01), 2026-09-01"@uk ;
+    res:costEUR 925.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-09-01T13:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r01 ;
+    res:triggeredBy id:ev-0023 ;
+    res:usesPart id:part-sensor .
+
+id:mw-0013 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова igbt-модуля (inv-h03), 2026-05-13"@uk ;
+    res:costEUR 2300.0 ;
+    res:performedBy id:emp-kravets ;
+    res:startedAt "2026-05-13T15:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h03 ;
+    res:triggeredBy id:ev-0025 ;
+    res:usesPart id:part-igbt .
+
+id:mw-0014 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегорання запобіжника dc (inv-kl02), 2026-04-29"@uk ;
+    res:costEUR 1720.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-04-29T07:00:00"^^xsd:dateTime ;
+    res:targets id:inv-kl02 ;
+    res:triggeredBy id:ev-0027 ;
+    res:usesPart id:part-cable,
+        id:part-fuse .
+
+id:mw-0015 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегрів генератора (wt-u03), 2026-05-07"@uk ;
+    res:costEUR 1520.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-05-07T05:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u03 ;
+    res:triggeredBy id:ev-0029 ;
+    res:usesPart id:part-brush,
+        id:part-fan .
+
+id:mw-0016 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: знос підшипника редуктора (wt-u02), 2026-04-02"@uk ;
+    res:costEUR 3830.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-04-02T20:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u02 ;
+    res:triggeredBy id:ev-0031 ;
+    res:usesPart id:part-bearing,
+        id:part-oil .
+
+id:mw-0017 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: несправність приводу кута атаки (wt-r08), 2026-06-02"@uk ;
+    res:costEUR 3950.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-06-02T04:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r08 ;
+    res:triggeredBy id:ev-0033 ;
+    res:usesPart id:part-pitch .
+
+id:mw-0018 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова датчика температури (wt-r06), 2026-02-14"@uk ;
+    res:costEUR 825.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-02-14T06:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r06 ;
+    res:triggeredBy id:ev-0035 ;
+    res:usesPart id:part-sensor .
+
+id:mw-0019 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова igbt-модуля (inv-h04), 2026-06-20"@uk ;
+    res:costEUR 2750.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-06-20T22:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h04 ;
+    res:triggeredBy id:ev-0037 ;
+    res:usesPart id:part-igbt .
+
+id:mw-0020 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегорання запобіжника dc (inv-b01), 2026-03-07"@uk ;
+    res:costEUR 920.0 ;
+    res:performedBy id:emp-popovych ;
+    res:startedAt "2026-03-07T23:00:00"^^xsd:dateTime ;
+    res:targets id:inv-b01 ;
+    res:triggeredBy id:ev-0039 ;
+    res:usesPart id:part-cable,
+        id:part-fuse .
+
+id:mw-0021 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегрів генератора (wt-u01), 2026-07-26"@uk ;
+    res:costEUR 2020.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-07-26T19:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u01 ;
+    res:triggeredBy id:ev-0041 ;
+    res:usesPart id:part-brush,
+        id:part-fan .
+
+id:mw-0022 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: знос підшипника редуктора (wt-u06), 2026-09-22"@uk ;
+    res:costEUR 2780.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-09-22T19:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u06 ;
+    res:triggeredBy id:ev-0043 ;
+    res:usesPart id:part-bearing,
+        id:part-oil .
+
+id:mw-0023 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: несправність приводу кута атаки (wt-u03), 2026-08-21"@uk ;
+    res:costEUR 3900.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-08-21T03:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u03 ;
+    res:triggeredBy id:ev-0045 ;
+    res:usesPart id:part-pitch .
+
+id:mw-0024 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова датчика температури (wt-s03), 2026-01-26"@uk ;
+    res:costEUR 325.0 ;
+    res:performedBy id:emp-savchuk ;
+    res:startedAt "2026-01-26T13:00:00"^^xsd:dateTime ;
+    res:targets id:wt-s03 ;
+    res:triggeredBy id:ev-0047 ;
+    res:usesPart id:part-sensor .
+
+id:mw-0025 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: відмова igbt-модуля (inv-m01), 2026-02-16"@uk ;
+    res:costEUR 2600.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-02-16T12:00:00"^^xsd:dateTime ;
+    res:targets id:inv-m01 ;
+    res:triggeredBy id:ev-0049 ;
+    res:usesPart id:part-igbt .
+
+id:mw-0026 a res:CorrectiveRepair,
+        res:MaintenanceWork ;
+    rdfs:label "Усунення: перегорання запобіжника dc (inv-sn06), 2026-07-28"@uk ;
+    res:costEUR 870.0 ;
+    res:performedBy id:emp-kravets ;
+    res:startedAt "2026-07-28T16:00:00"^^xsd:dateTime ;
+    res:targets id:inv-sn06 ;
+    res:triggeredBy id:ev-0051 ;
+    res:usesPart id:part-cable,
+        id:part-fuse .
+
+id:mw-0027 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-sk08), 2026-06-18"@uk ;
+    res:costEUR 850.0 ;
+    res:performedBy id:emp-kovalchuk ;
+    res:startedAt "2026-06-18T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-sk08 ;
+    res:usesPart id:part-cable .
+
+id:mw-0028 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-b06), 2026-07-13"@uk ;
+    res:costEUR 500.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-07-13T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-b06 .
+
+id:mw-0029 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-sn03), 2026-10-13"@uk ;
+    res:costEUR 1400.0 ;
+    res:performedBy id:emp-kravets ;
+    res:startedAt "2026-10-13T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-sn03 .
+
+id:mw-0030 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-h02), 2026-07-28"@uk ;
+    res:costEUR 650.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-07-28T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h02 ;
+    res:usesPart id:part-filter .
+
+id:mw-0031 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-sn06), 2026-04-09"@uk ;
+    res:costEUR 950.0 ;
+    res:performedBy id:emp-kravets ;
+    res:startedAt "2026-04-09T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-sn06 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0032 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-b02), 2026-06-22"@uk ;
+    res:costEUR 800.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-06-22T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-b02 .
+
+id:mw-0033 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-sn04), 2026-08-05"@uk ;
+    res:costEUR 1500.0 ;
+    res:performedBy id:emp-kravets ;
+    res:startedAt "2026-08-05T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-sn04 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0034 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-b02), 2026-10-22"@uk ;
+    res:costEUR 1100.0 ;
+    res:performedBy id:emp-popovych ;
+    res:startedAt "2026-10-22T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-b02 ;
+    res:usesPart id:part-cable .
+
+id:mw-0035 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-k04), 2026-08-06"@uk ;
+    res:costEUR 400.0 ;
+    res:performedBy id:emp-kovalchuk ;
+    res:startedAt "2026-08-06T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-k04 ;
+    res:usesPart id:part-cable .
+
+id:mw-0036 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-k07), 2026-04-15"@uk ;
+    res:costEUR 700.0 ;
+    res:performedBy id:emp-hnatiuk ;
+    res:startedAt "2026-04-15T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-k07 ;
+    res:usesPart id:part-cable .
+
+id:mw-0037 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-kl02), 2026-07-09"@uk ;
+    res:costEUR 600.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-07-09T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-kl02 ;
+    res:usesPart id:part-cable .
+
+id:mw-0038 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-s03), 2026-09-02"@uk ;
+    res:costEUR 1350.0 ;
+    res:performedBy id:emp-savchuk ;
+    res:startedAt "2026-09-02T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-s03 .
+
+id:mw-0039 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-m01), 2026-11-02"@uk ;
+    res:costEUR 1400.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-11-02T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-m01 .
+
+id:mw-0040 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-k04), 2026-01-20"@uk ;
+    res:costEUR 1500.0 ;
+    res:performedBy id:emp-melnyk ;
+    res:startedAt "2026-01-20T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-k04 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0041 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-u06), 2026-11-04"@uk ;
+    res:costEUR 950.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-11-04T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-u06 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0042 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-sn01), 2026-05-25"@uk ;
+    res:costEUR 1300.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-05-25T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-sn01 ;
+    res:usesPart id:part-cable .
+
+id:mw-0043 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-m04), 2026-03-10"@uk ;
+    res:costEUR 1400.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-03-10T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-m04 .
+
+id:mw-0044 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-s06), 2026-10-22"@uk ;
+    res:costEUR 650.0 ;
+    res:performedBy id:emp-danyliuk ;
+    res:startedAt "2026-10-22T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-s06 .
+
+id:mw-0045 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-sn01), 2026-10-23"@uk ;
+    res:costEUR 300.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-10-23T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-sn01 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0046 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-b03), 2026-05-28"@uk ;
+    res:costEUR 1300.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-05-28T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-b03 .
+
+id:mw-0047 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-sn05), 2026-09-14"@uk ;
+    res:costEUR 750.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-09-14T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-sn05 .
+
+id:mw-0048 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-m04), 2026-07-27"@uk ;
+    res:costEUR 200.0 ;
+    res:performedBy id:emp-popovych ;
+    res:startedAt "2026-07-27T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-m04 ;
+    res:usesPart id:part-filter .
+
+id:mw-0049 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-h03), 2026-11-27"@uk ;
+    res:costEUR 750.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-11-27T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h03 ;
+    res:usesPart id:part-cable .
+
+id:mw-0050 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-b05), 2026-12-17"@uk ;
+    res:costEUR 450.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-12-17T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-b05 ;
+    res:usesPart id:part-cable .
+
+id:mw-0051 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-b06), 2026-07-27"@uk ;
+    res:costEUR 900.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-07-27T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-b06 ;
+    res:usesPart id:part-cable .
+
+id:mw-0052 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-sn04), 2026-02-09"@uk ;
+    res:costEUR 550.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-02-09T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-sn04 ;
+    res:usesPart id:part-filter .
+
+id:mw-0053 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-b04), 2026-10-22"@uk ;
+    res:costEUR 1100.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-10-22T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-b04 ;
+    res:usesPart id:part-cable .
+
+id:mw-0054 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-sn01), 2026-06-06"@uk ;
+    res:costEUR 950.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-06-06T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-sn01 .
+
+id:mw-0055 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-h03), 2026-05-11"@uk ;
+    res:costEUR 1450.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-05-11T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h03 ;
+    res:usesPart id:part-filter .
+
+id:mw-0056 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-r08), 2026-04-03"@uk ;
+    res:costEUR 1000.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-04-03T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r08 .
+
+id:mw-0057 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-r03), 2026-04-23"@uk ;
+    res:costEUR 1050.0 ;
+    res:performedBy id:emp-bilyk ;
+    res:startedAt "2026-04-23T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r03 ;
+    res:usesPart id:part-cable .
+
+id:mw-0058 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-h01), 2026-01-03"@uk ;
+    res:costEUR 900.0 ;
+    res:performedBy id:emp-kravets ;
+    res:startedAt "2026-01-03T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h01 ;
+    res:usesPart id:part-cable .
+
+id:mw-0059 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-h02), 2026-04-10"@uk ;
+    res:costEUR 1300.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-04-10T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-h02 ;
+    res:usesPart id:part-cable .
+
+id:mw-0060 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-sn03), 2026-09-12"@uk ;
+    res:costEUR 1050.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-09-12T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-sn03 ;
+    res:usesPart id:part-cable .
+
+id:mw-0061 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-b01), 2026-08-09"@uk ;
+    res:costEUR 1300.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-08-09T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-b01 ;
+    res:usesPart id:part-filter .
+
+id:mw-0062 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-h04), 2026-12-07"@uk ;
+    res:costEUR 350.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-12-07T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-h04 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0063 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (pv-kl01), 2026-04-24"@uk ;
+    res:costEUR 500.0 ;
+    res:performedBy id:emp-boiko ;
+    res:startedAt "2026-04-24T09:00:00"^^xsd:dateTime ;
+    res:targets id:pv-kl01 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0064 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-h02), 2026-04-10"@uk ;
+    res:costEUR 350.0 ;
+    res:performedBy id:emp-tkach ;
+    res:startedAt "2026-04-10T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-h02 ;
+    res:usesPart id:part-filter .
+
+id:mw-0065 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (wt-r02), 2026-01-23"@uk ;
+    res:costEUR 650.0 ;
+    res:performedBy id:emp-lukach ;
+    res:startedAt "2026-01-23T09:00:00"^^xsd:dateTime ;
+    res:targets id:wt-r02 ;
+    res:usesPart id:part-filter,
+        id:part-oil .
+
+id:mw-0066 a res:MaintenanceWork,
+        res:PlannedMaintenance ;
+    rdfs:label "Планове ТО (inv-m01), 2026-01-18"@uk ;
+    res:costEUR 250.0 ;
+    res:performedBy id:emp-fedak ;
+    res:startedAt "2026-01-18T09:00:00"^^xsd:dateTime ;
+    res:targets id:inv-m01 ;
+    res:usesPart id:part-filter .
+
+id:pv-b03 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ B-03"@uk ;
+    res:dependsOn id:inv-b03 ;
+    res:installedAt id:sp-berehove ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 1700.0 ;
+    res:stateOfHealth 85.0 .
+
+id:pv-h03 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ H-03"@uk ;
+    res:dependsOn id:inv-h03 ;
+    res:installedAt id:sp-halych ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 3000.0 ;
+    res:stateOfHealth 98.0 .
+
+id:pv-kl03 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ KL-03"@uk ;
+    res:dependsOn id:inv-kl03 ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2400.0 ;
+    res:stateOfHealth 90.0 .
+
+id:pv-kl04 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ KL-04"@uk ;
+    res:dependsOn id:inv-kl04 ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2400.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-m02 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ M-02"@uk ;
+    res:dependsOn id:inv-m02 ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 94.0 .
+
+id:pv-m03 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ M-03"@uk ;
+    res:dependsOn id:inv-m03 ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 87.0 .
+
+id:pv-sn02 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ SN-02"@uk ;
+    res:dependsOn id:inv-sn02 ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 98.0 .
+
+id:pv-sn03 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ SN-03"@uk ;
+    res:dependsOn id:inv-sn03 ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-sn05 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ SN-05"@uk ;
+    res:dependsOn id:inv-sn05 ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 97.0 .
+
+id:rule-cheap-charge a res:ControlRule ;
+    rdfs:label "Заряджання за низької ціни"@uk ;
+    res:conditionText "ціна РДН < 50 EUR/МВт·год і SoC < 90 %" ;
+    res:controls id:bess-k01,
+        id:bess-kl01 .
+
+id:rule-inverter-derate a res:ControlRule ;
+    rdfs:label "Обмеження інвертора при перегріві"@uk ;
+    res:conditionText "температура IGBT > 70 °C" ;
+    res:controls id:inv-b01,
+        id:inv-b02,
+        id:inv-b03,
+        id:inv-b04,
+        id:inv-b05,
+        id:inv-b06,
+        id:inv-h01,
+        id:inv-h02,
+        id:inv-h03,
+        id:inv-h04,
+        id:inv-kl01,
+        id:inv-kl02,
+        id:inv-kl03,
+        id:inv-kl04,
+        id:inv-m01,
+        id:inv-m02,
+        id:inv-m03,
+        id:inv-m04,
+        id:inv-sn01,
+        id:inv-sn02,
+        id:inv-sn03,
+        id:inv-sn04,
+        id:inv-sn05,
+        id:inv-sn06 .
+
+id:rule-overheat a res:ControlRule ;
+    rdfs:label "Зниження потужності при перегріві"@uk ;
+    res:conditionText "температура редуктора > 85 °C" ;
+    res:controls id:wt-k01,
+        id:wt-k02,
+        id:wt-k03,
+        id:wt-k04,
+        id:wt-k05,
+        id:wt-k06,
+        id:wt-k07,
+        id:wt-k08 .
+
+id:rule-storm-stop a res:ControlRule ;
+    rdfs:label "Зупинка при штормовому вітрі"@uk ;
+    res:conditionText "швидкість вітру > 25 м/с протягом 10 с" ;
+    res:controls id:wt-k01,
+        id:wt-k02,
+        id:wt-k03,
+        id:wt-k04,
+        id:wt-k05,
+        id:wt-k06,
+        id:wt-k07,
+        id:wt-k08,
+        id:wt-r01,
+        id:wt-r02,
+        id:wt-r03,
+        id:wt-r04,
+        id:wt-r05,
+        id:wt-r06,
+        id:wt-r07,
+        id:wt-r08,
+        id:wt-s01,
+        id:wt-s02,
+        id:wt-s03,
+        id:wt-s04,
+        id:wt-s05,
+        id:wt-s06,
+        id:wt-sk01,
+        id:wt-sk02,
+        id:wt-sk03,
+        id:wt-sk04,
+        id:wt-sk05,
+        id:wt-sk06,
+        id:wt-sk07,
+        id:wt-sk08,
+        id:wt-u01,
+        id:wt-u02,
+        id:wt-u03,
+        id:wt-u04,
+        id:wt-u05,
+        id:wt-u06 .
+
+id:bess-k01 a res:BatteryStorage,
+        res:Equipment ;
+    rdfs:label "Накопичувач BESS-K01"@uk ;
+    res:capacityMWh 5.0 ;
+    res:dependsOn id:tr-karpatska ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Tesla Megapack 2" ;
+    res:ratedPowerKW 2500.0 ;
+    res:stateOfHealth 92.0 .
+
+id:bess-kl01 a res:BatteryStorage,
+        res:Equipment ;
+    rdfs:label "Накопичувач BESS-KL01"@uk ;
+    res:capacityMWh 2.0 ;
+    res:dependsOn id:tr-kolomyia ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "Tesla Megapack 2" ;
+    res:ratedPowerKW 1000.0 ;
+    res:stateOfHealth 96.0 .
+
+id:emp-hnatiuk a res:Employee ;
+    rdfs:label "Василь Гнатюк"@uk ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "технік ВЕУ" .
+
+id:emp-melnyk a res:Employee ;
+    rdfs:label "Ірина Мельник"@uk ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "оператор диспетчерського пункту" .
+
+id:ev-0001 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегрів редуктора K-02"@uk ;
+    res:affects id:wt-k02 ;
+    res:causedBy id:ev-0002 ;
+    res:documentedIn id:rec-0001 ;
+    res:durationH 14.0 ;
+    res:occurredAt "2026-11-09T11:32:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:ev-0002 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Перевищення температури редуктора K-02"@uk ;
+    res:affects id:wt-k02 ;
+    res:durationH 0.5 ;
+    res:occurredAt "2026-11-09T11:30:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0003 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова інвертора H-02"@uk ;
+    res:affects id:inv-h02 ;
+    res:documentedIn id:rec-0002 ;
+    res:durationH 6.0 ;
+    res:occurredAt "2026-11-07T10:15:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0004 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегрів генератора (wt-r05)"@uk ;
+    res:affects id:wt-r05 ;
+    res:durationH 0.3 ;
+    res:occurredAt "2026-08-07T12:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0005 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегрів генератора (wt-r05)"@uk ;
+    res:affects id:wt-r05 ;
+    res:causedBy id:ev-0004 ;
+    res:documentedIn id:rec-0003 ;
+    res:durationH 11.0 ;
+    res:occurredAt "2026-08-07T12:05:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:ev-0006 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: знос підшипника редуктора (wt-r05)"@uk ;
+    res:affects id:wt-r05 ;
+    res:durationH 1.0 ;
+    res:occurredAt "2026-03-07T10:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0007 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Знос підшипника редуктора (wt-r05)"@uk ;
+    res:affects id:wt-r05 ;
+    res:causedBy id:ev-0006 ;
+    res:durationH 20.4 ;
+    res:occurredAt "2026-03-07T11:19:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0008 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: несправність приводу кута атаки (wt-r04)"@uk ;
+    res:affects id:wt-r04 ;
+    res:durationH 0.2 ;
+    res:occurredAt "2026-09-28T14:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0009 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Несправність приводу кута атаки (wt-r04)"@uk ;
+    res:affects id:wt-r04 ;
+    res:causedBy id:ev-0008 ;
+    res:documentedIn id:rec-0004 ;
+    res:durationH 30.9 ;
+    res:occurredAt "2026-09-28T15:10:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0010 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова датчика температури (wt-u03)"@uk ;
+    res:affects id:wt-u03 ;
+    res:durationH 0.7 ;
+    res:occurredAt "2026-07-04T15:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0011 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова датчика температури (wt-u03)"@uk ;
+    res:affects id:wt-u03 ;
+    res:causedBy id:ev-0010 ;
+    res:durationH 4.8 ;
+    res:occurredAt "2026-07-04T15:10:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0012 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова igbt-модуля (inv-b05)"@uk ;
+    res:affects id:inv-b05 ;
+    res:durationH 0.3 ;
+    res:occurredAt "2026-06-08T10:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0013 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова IGBT-модуля (inv-b05)"@uk ;
+    res:affects id:inv-b05 ;
+    res:causedBy id:ev-0012 ;
+    res:documentedIn id:rec-0005 ;
+    res:durationH 17.5 ;
+    res:occurredAt "2026-06-08T11:27:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:ev-0014 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегорання запобіжника dc (inv-b03)"@uk ;
+    res:affects id:inv-b03 ;
+    res:durationH 0.6 ;
+    res:occurredAt "2026-10-04T07:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0015 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегорання запобіжника DC (inv-b03)"@uk ;
+    res:affects id:inv-b03 ;
+    res:causedBy id:ev-0014 ;
+    res:durationH 31.9 ;
+    res:occurredAt "2026-10-04T07:21:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:ev-0016 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегрів генератора (wt-r02)"@uk ;
+    res:affects id:wt-r02 ;
+    res:durationH 0.7 ;
+    res:occurredAt "2026-09-23T10:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0017 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегрів генератора (wt-r02)"@uk ;
+    res:affects id:wt-r02 ;
+    res:causedBy id:ev-0016 ;
+    res:documentedIn id:rec-0006 ;
+    res:durationH 33.7 ;
+    res:occurredAt "2026-09-23T11:15:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:ev-0018 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: знос підшипника редуктора (wt-k08)"@uk ;
+    res:affects id:wt-k08 ;
+    res:durationH 0.7 ;
+    res:occurredAt "2026-09-05T10:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0019 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Знос підшипника редуктора (wt-k08)"@uk ;
+    res:affects id:wt-k08 ;
+    res:causedBy id:ev-0018 ;
+    res:durationH 25.4 ;
+    res:occurredAt "2026-09-05T10:48:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0020 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: несправність приводу кута атаки (wt-k05)"@uk ;
+    res:affects id:wt-k05 ;
+    res:durationH 0.2 ;
+    res:occurredAt "2026-02-21T12:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0021 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Несправність приводу кута атаки (wt-k05)"@uk ;
+    res:affects id:wt-k05 ;
+    res:causedBy id:ev-0020 ;
+    res:documentedIn id:rec-0007 ;
+    res:durationH 23.7 ;
+    res:occurredAt "2026-02-21T12:47:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0022 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова датчика температури (wt-r01)"@uk ;
+    res:affects id:wt-r01 ;
+    res:durationH 1.0 ;
+    res:occurredAt "2026-09-01T07:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0023 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова датчика температури (wt-r01)"@uk ;
+    res:affects id:wt-r01 ;
+    res:causedBy id:ev-0022 ;
+    res:durationH 3.2 ;
+    res:occurredAt "2026-09-01T07:24:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0024 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова igbt-модуля (inv-h03)"@uk ;
+    res:affects id:inv-h03 ;
+    res:durationH 0.9 ;
+    res:occurredAt "2026-05-12T18:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0025 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова IGBT-модуля (inv-h03)"@uk ;
+    res:affects id:inv-h03 ;
+    res:causedBy id:ev-0024 ;
+    res:documentedIn id:rec-0008 ;
+    res:durationH 10.5 ;
+    res:occurredAt "2026-05-12T18:31:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0026 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегорання запобіжника dc (inv-kl02)"@uk ;
+    res:affects id:inv-kl02 ;
+    res:durationH 0.9 ;
+    res:occurredAt "2026-04-28T08:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0027 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегорання запобіжника DC (inv-kl02)"@uk ;
+    res:affects id:inv-kl02 ;
+    res:causedBy id:ev-0026 ;
+    res:durationH 27.0 ;
+    res:occurredAt "2026-04-28T08:08:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0028 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегрів генератора (wt-u03)"@uk ;
+    res:affects id:wt-u03 ;
+    res:durationH 0.5 ;
+    res:occurredAt "2026-05-06T18:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0029 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегрів генератора (wt-u03)"@uk ;
+    res:affects id:wt-u03 ;
+    res:causedBy id:ev-0028 ;
+    res:documentedIn id:rec-0009 ;
+    res:durationH 9.6 ;
+    res:occurredAt "2026-05-06T18:09:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:ev-0030 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: знос підшипника редуктора (wt-u02)"@uk ;
+    res:affects id:wt-u02 ;
+    res:durationH 0.5 ;
+    res:occurredAt "2026-04-01T16:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0031 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Знос підшипника редуктора (wt-u02)"@uk ;
+    res:affects id:wt-u02 ;
+    res:causedBy id:ev-0030 ;
+    res:durationH 34.9 ;
+    res:occurredAt "2026-04-01T16:40:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0032 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: несправність приводу кута атаки (wt-r08)"@uk ;
+    res:affects id:wt-r08 ;
+    res:durationH 0.3 ;
+    res:occurredAt "2026-06-01T07:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0033 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Несправність приводу кута атаки (wt-r08)"@uk ;
+    res:affects id:wt-r08 ;
+    res:causedBy id:ev-0032 ;
+    res:documentedIn id:rec-0010 ;
+    res:durationH 5.7 ;
+    res:occurredAt "2026-06-01T07:38:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0034 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова датчика температури (wt-r06)"@uk ;
+    res:affects id:wt-r06 ;
+    res:durationH 0.4 ;
+    res:occurredAt "2026-02-13T15:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0035 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова датчика температури (wt-r06)"@uk ;
+    res:affects id:wt-r06 ;
+    res:causedBy id:ev-0034 ;
+    res:durationH 19.7 ;
+    res:occurredAt "2026-02-13T16:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0036 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова igbt-модуля (inv-h04)"@uk ;
+    res:affects id:inv-h04 ;
+    res:durationH 0.8 ;
+    res:occurredAt "2026-06-20T11:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0037 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова IGBT-модуля (inv-h04)"@uk ;
+    res:affects id:inv-h04 ;
+    res:causedBy id:ev-0036 ;
+    res:documentedIn id:rec-0011 ;
+    res:durationH 12.5 ;
+    res:occurredAt "2026-06-20T11:43:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0038 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегорання запобіжника dc (inv-b01)"@uk ;
+    res:affects id:inv-b01 ;
+    res:durationH 0.7 ;
+    res:occurredAt "2026-03-07T12:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0039 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегорання запобіжника DC (inv-b01)"@uk ;
+    res:affects id:inv-b01 ;
+    res:causedBy id:ev-0038 ;
+    res:durationH 21.3 ;
+    res:occurredAt "2026-03-07T12:27:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0040 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегрів генератора (wt-u01)"@uk ;
+    res:affects id:wt-u01 ;
+    res:durationH 0.6 ;
+    res:occurredAt "2026-07-26T15:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0041 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегрів генератора (wt-u01)"@uk ;
+    res:affects id:wt-u01 ;
+    res:causedBy id:ev-0040 ;
+    res:documentedIn id:rec-0012 ;
+    res:durationH 9.3 ;
+    res:occurredAt "2026-07-26T16:01:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0042 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: знос підшипника редуктора (wt-u06)"@uk ;
+    res:affects id:wt-u06 ;
+    res:durationH 0.3 ;
+    res:occurredAt "2026-09-22T16:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0043 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Знос підшипника редуктора (wt-u06)"@uk ;
+    res:affects id:wt-u06 ;
+    res:causedBy id:ev-0042 ;
+    res:durationH 12.6 ;
+    res:occurredAt "2026-09-22T16:35:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0044 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: несправність приводу кута атаки (wt-u03)"@uk ;
+    res:affects id:wt-u03 ;
+    res:durationH 0.6 ;
+    res:occurredAt "2026-08-20T18:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0045 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Несправність приводу кута атаки (wt-u03)"@uk ;
+    res:affects id:wt-u03 ;
+    res:causedBy id:ev-0044 ;
+    res:documentedIn id:rec-0013 ;
+    res:durationH 8.6 ;
+    res:occurredAt "2026-08-20T19:25:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0046 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова датчика температури (wt-s03)"@uk ;
+    res:affects id:wt-s03 ;
+    res:durationH 0.8 ;
+    res:occurredAt "2026-01-25T18:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:ev-0047 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова датчика температури (wt-s03)"@uk ;
+    res:affects id:wt-s03 ;
+    res:causedBy id:ev-0046 ;
+    res:durationH 29.3 ;
+    res:occurredAt "2026-01-25T18:33:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0048 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: відмова igbt-модуля (inv-m01)"@uk ;
+    res:affects id:inv-m01 ;
+    res:durationH 0.7 ;
+    res:occurredAt "2026-02-15T08:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0049 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Відмова IGBT-модуля (inv-m01)"@uk ;
+    res:affects id:inv-m01 ;
+    res:causedBy id:ev-0048 ;
+    res:documentedIn id:rec-0014 ;
+    res:durationH 12.8 ;
+    res:occurredAt "2026-02-15T09:16:00"^^xsd:dateTime ;
+    res:severity 5 .
+
+id:ev-0050 a res:AlarmEvent,
+        res:Event ;
+    rdfs:label "Попередження: перегорання запобіжника dc (inv-sn06)"@uk ;
+    res:affects id:inv-sn06 ;
+    res:durationH 0.9 ;
+    res:occurredAt "2026-07-27T14:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0051 a res:Event,
+        res:FailureEvent ;
+    rdfs:label "Перегорання запобіжника DC (inv-sn06)"@uk ;
+    res:affects id:inv-sn06 ;
+    res:causedBy id:ev-0050 ;
+    res:durationH 10.8 ;
+    res:occurredAt "2026-07-27T15:05:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:gearbox-k01 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-01"@uk .
+
+id:gearbox-k02 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-02"@uk .
+
+id:gearbox-k03 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-03"@uk .
+
+id:gearbox-k04 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-04"@uk .
+
+id:gearbox-k05 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-05"@uk .
+
+id:gearbox-k06 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-06"@uk .
+
+id:gearbox-k07 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-07"@uk .
+
+id:gearbox-k08 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор K-08"@uk .
+
+id:gearbox-r01 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-01"@uk .
+
+id:gearbox-r02 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-02"@uk .
+
+id:gearbox-r03 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-03"@uk .
+
+id:gearbox-r04 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-04"@uk .
+
+id:gearbox-r05 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-05"@uk .
+
+id:gearbox-r06 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-06"@uk .
+
+id:gearbox-r07 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-07"@uk .
+
+id:gearbox-r08 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор R-08"@uk .
+
+id:gearbox-s01 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор S-01"@uk .
+
+id:gearbox-s02 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор S-02"@uk .
+
+id:gearbox-s03 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор S-03"@uk .
+
+id:gearbox-s04 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор S-04"@uk .
+
+id:gearbox-s05 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор S-05"@uk .
+
+id:gearbox-s06 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор S-06"@uk .
+
+id:gearbox-sk01 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-01"@uk .
+
+id:gearbox-sk02 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-02"@uk .
+
+id:gearbox-sk03 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-03"@uk .
+
+id:gearbox-sk04 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-04"@uk .
+
+id:gearbox-sk05 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-05"@uk .
+
+id:gearbox-sk06 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-06"@uk .
+
+id:gearbox-sk07 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-07"@uk .
+
+id:gearbox-sk08 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор SK-08"@uk .
+
+id:gearbox-u01 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор U-01"@uk .
+
+id:gearbox-u02 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор U-02"@uk .
+
+id:gearbox-u03 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор U-03"@uk .
+
+id:gearbox-u04 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор U-04"@uk .
+
+id:gearbox-u05 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор U-05"@uk .
+
+id:gearbox-u06 a res:Component,
+        res:Gearbox ;
+    rdfs:label "Редуктор U-06"@uk .
+
+id:generator-k01 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-01"@uk .
+
+id:generator-k02 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-02"@uk .
+
+id:generator-k03 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-03"@uk .
+
+id:generator-k04 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-04"@uk .
+
+id:generator-k05 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-05"@uk .
+
+id:generator-k06 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-06"@uk .
+
+id:generator-k07 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-07"@uk .
+
+id:generator-k08 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор K-08"@uk .
+
+id:generator-r01 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-01"@uk .
+
+id:generator-r02 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-02"@uk .
+
+id:generator-r03 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-03"@uk .
+
+id:generator-r04 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-04"@uk .
+
+id:generator-r05 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-05"@uk .
+
+id:generator-r06 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-06"@uk .
+
+id:generator-r07 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-07"@uk .
+
+id:generator-r08 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор R-08"@uk .
+
+id:generator-s01 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор S-01"@uk .
+
+id:generator-s02 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор S-02"@uk .
+
+id:generator-s03 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор S-03"@uk .
+
+id:generator-s04 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор S-04"@uk .
+
+id:generator-s05 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор S-05"@uk .
+
+id:generator-s06 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор S-06"@uk .
+
+id:generator-sk01 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-01"@uk .
+
+id:generator-sk02 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-02"@uk .
+
+id:generator-sk03 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-03"@uk .
+
+id:generator-sk04 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-04"@uk .
+
+id:generator-sk05 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-05"@uk .
+
+id:generator-sk06 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-06"@uk .
+
+id:generator-sk07 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-07"@uk .
+
+id:generator-sk08 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор SK-08"@uk .
+
+id:generator-u01 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор U-01"@uk .
+
+id:generator-u02 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор U-02"@uk .
+
+id:generator-u03 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор U-03"@uk .
+
+id:generator-u04 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор U-04"@uk .
+
+id:generator-u05 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор U-05"@uk .
+
+id:generator-u06 a res:Component,
+        res:Generator ;
+    rdfs:label "Генератор U-06"@uk .
+
+id:pv-b02 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ B-02"@uk ;
+    res:dependsOn id:inv-b02 ;
+    res:installedAt id:sp-berehove ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 1700.0 ;
+    res:stateOfHealth 87.0 .
+
+id:pv-b04 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ B-04"@uk ;
+    res:dependsOn id:inv-b04 ;
+    res:installedAt id:sp-berehove ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 1700.0 ;
+    res:stateOfHealth 93.0 .
+
+id:pv-b05 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ B-05"@uk ;
+    res:dependsOn id:inv-b05 ;
+    res:installedAt id:sp-berehove ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 1700.0 ;
+    res:stateOfHealth 93.0 .
+
+id:pv-b06 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ B-06"@uk ;
+    res:dependsOn id:inv-b06 ;
+    res:installedAt id:sp-berehove ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 1700.0 ;
+    res:stateOfHealth 98.0 .
+
+id:pv-h01 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ H-01"@uk ;
+    res:dependsOn id:inv-h01 ;
+    res:installedAt id:sp-halych ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 3000.0 ;
+    res:stateOfHealth 86.0 .
+
+id:pv-h02 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ H-02"@uk ;
+    res:dependsOn id:inv-h02 ;
+    res:installedAt id:sp-halych ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 3000.0 ;
+    res:stateOfHealth 98.0 .
+
+id:pv-h04 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ H-04"@uk ;
+    res:dependsOn id:inv-h04 ;
+    res:installedAt id:sp-halych ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 3000.0 ;
+    res:stateOfHealth 91.0 .
+
+id:pv-kl02 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ KL-02"@uk ;
+    res:dependsOn id:inv-kl02 ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2400.0 ;
+    res:stateOfHealth 87.0 .
+
+id:pv-sn04 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ SN-04"@uk ;
+    res:dependsOn id:inv-sn04 ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-sn06 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ SN-06"@uk ;
+    res:dependsOn id:inv-sn06 ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 97.0 .
+
+id:rec-0001 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0847"@uk ;
+    res:date "2026-11-09"^^xsd:date ;
+    res:number "АПС-2026-0847" .
+
+id:rec-0002 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0848"@uk ;
+    res:date "2026-11-07"^^xsd:date ;
+    res:number "АПС-2026-0848" .
+
+id:rec-0003 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0849"@uk ;
+    res:date "2026-08-07"^^xsd:date ;
+    res:number "АПС-2026-0849" .
+
+id:rec-0004 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0850"@uk ;
+    res:date "2026-09-28"^^xsd:date ;
+    res:number "АПС-2026-0850" .
+
+id:rec-0005 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0851"@uk ;
+    res:date "2026-06-08"^^xsd:date ;
+    res:number "АПС-2026-0851" .
+
+id:rec-0006 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0852"@uk ;
+    res:date "2026-09-23"^^xsd:date ;
+    res:number "АПС-2026-0852" .
+
+id:rec-0007 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0853"@uk ;
+    res:date "2026-02-21"^^xsd:date ;
+    res:number "АПС-2026-0853" .
+
+id:rec-0008 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0854"@uk ;
+    res:date "2026-05-12"^^xsd:date ;
+    res:number "АПС-2026-0854" .
+
+id:rec-0009 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0855"@uk ;
+    res:date "2026-05-06"^^xsd:date ;
+    res:number "АПС-2026-0855" .
+
+id:rec-0010 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0856"@uk ;
+    res:date "2026-06-01"^^xsd:date ;
+    res:number "АПС-2026-0856" .
+
+id:rec-0011 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0857"@uk ;
+    res:date "2026-06-20"^^xsd:date ;
+    res:number "АПС-2026-0857" .
+
+id:rec-0012 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0858"@uk ;
+    res:date "2026-07-26"^^xsd:date ;
+    res:number "АПС-2026-0858" .
+
+id:rec-0013 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0859"@uk ;
+    res:date "2026-08-20"^^xsd:date ;
+    res:number "АПС-2026-0859" .
+
+id:rec-0014 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0860"@uk ;
+    res:date "2026-02-15"^^xsd:date ;
+    res:number "АПС-2026-0860" .
+
+id:rotor-k01 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-01"@uk .
+
+id:rotor-k02 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-02"@uk .
+
+id:rotor-k03 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-03"@uk .
+
+id:rotor-k04 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-04"@uk .
+
+id:rotor-k05 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-05"@uk .
+
+id:rotor-k06 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-06"@uk .
+
+id:rotor-k07 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-07"@uk .
+
+id:rotor-k08 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор K-08"@uk .
+
+id:rotor-r01 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-01"@uk .
+
+id:rotor-r02 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-02"@uk .
+
+id:rotor-r03 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-03"@uk .
+
+id:rotor-r04 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-04"@uk .
+
+id:rotor-r05 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-05"@uk .
+
+id:rotor-r06 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-06"@uk .
+
+id:rotor-r07 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-07"@uk .
+
+id:rotor-r08 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор R-08"@uk .
+
+id:rotor-s01 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор S-01"@uk .
+
+id:rotor-s02 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор S-02"@uk .
+
+id:rotor-s03 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор S-03"@uk .
+
+id:rotor-s04 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор S-04"@uk .
+
+id:rotor-s05 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор S-05"@uk .
+
+id:rotor-s06 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор S-06"@uk .
+
+id:rotor-sk01 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-01"@uk .
+
+id:rotor-sk02 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-02"@uk .
+
+id:rotor-sk03 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-03"@uk .
+
+id:rotor-sk04 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-04"@uk .
+
+id:rotor-sk05 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-05"@uk .
+
+id:rotor-sk06 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-06"@uk .
+
+id:rotor-sk07 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-07"@uk .
+
+id:rotor-sk08 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор SK-08"@uk .
+
+id:rotor-u01 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор U-01"@uk .
+
+id:rotor-u02 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор U-02"@uk .
+
+id:rotor-u03 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор U-03"@uk .
+
+id:rotor-u04 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор U-04"@uk .
+
+id:rotor-u05 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор U-05"@uk .
+
+id:rotor-u06 a res:Component,
+        res:Rotor ;
+    rdfs:label "Ротор U-06"@uk .
+
+id:wd-sp-berehove-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз СЕС «Берегове» 11.11.2026"@uk ;
+    res:irradianceWm2 133.0 .
+
+id:wd-sp-halych-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз СЕС «Галич-1» 11.11.2026"@uk ;
+    res:irradianceWm2 192.0 .
+
+id:wd-sp-kolomyia-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз СЕС «Коломия» 11.11.2026"@uk ;
+    res:irradianceWm2 232.0 .
+
+id:wd-sp-mukachevo-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз СЕС «Мукачево» 11.11.2026"@uk ;
+    res:irradianceWm2 133.0 .
+
+id:wd-sp-sniatyn-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз СЕС «Снятин» 11.11.2026"@uk ;
+    res:irradianceWm2 267.0 .
+
+id:wd-wf-karpatska-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз ВЕС «Карпатська» 11.11.2026"@uk ;
+    res:windSpeedMS 7.0 .
+
+id:wd-wf-rakhiv-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз ВЕС «Рахівська» 11.11.2026"@uk ;
+    res:windSpeedMS 5.5 .
+
+id:wd-wf-sambir-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз ВЕС «Самбірська» 11.11.2026"@uk ;
+    res:windSpeedMS 9.5 .
+
+id:wd-wf-skole-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз ВЕС «Сколівська» 11.11.2026"@uk ;
+    res:windSpeedMS 11.0 .
+
+id:wd-wf-uzhok-20261111 a res:WeatherData ;
+    rdfs:label "Метеопрогноз ВЕС «Ужоцька» 11.11.2026"@uk ;
+    res:windSpeedMS 5.7 .
+
+id:anm-k01 a res:Anemometer,
+        res:Equipment,
+        res:Sensor ;
+    rdfs:label "Анемометр ANM-K01"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-k01 .
+
+id:anm-r01 a res:Anemometer,
+        res:Equipment,
+        res:Sensor ;
+    rdfs:label "Анемометр ANM-R01"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-r01 .
+
+id:anm-s01 a res:Anemometer,
+        res:Equipment,
+        res:Sensor ;
+    rdfs:label "Анемометр ANM-S01"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-s01 .
+
+id:anm-sk01 a res:Anemometer,
+        res:Equipment,
+        res:Sensor ;
+    rdfs:label "Анемометр ANM-SK01"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-sk01 .
+
+id:anm-u01 a res:Anemometer,
+        res:Equipment,
+        res:Sensor ;
+    rdfs:label "Анемометр ANM-U01"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-u01 .
+
+id:emp-danyliuk a res:Employee ;
+    rdfs:label "Роман Данилюк"@uk ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "начальник служби ТО" .
+
+id:inv-b04 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор B-04"@uk ;
+    res:dependsOn id:tr-berehove ;
+    res:installedAt id:sp-berehove ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 86.0 .
+
+id:inv-kl01 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор KL-01"@uk ;
+    res:dependsOn id:tr-kolomyia ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 92.0 .
+
+id:inv-kl03 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор KL-03"@uk ;
+    res:dependsOn id:tr-kolomyia ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 89.0 .
+
+id:inv-kl04 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор KL-04"@uk ;
+    res:dependsOn id:tr-kolomyia ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 84.0 .
+
+id:inv-m02 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор M-02"@uk ;
+    res:dependsOn id:tr-mukachevo ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 80.0 .
+
+id:inv-m03 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор M-03"@uk ;
+    res:dependsOn id:tr-mukachevo ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 98.0 .
+
+id:inv-m04 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор M-04"@uk ;
+    res:dependsOn id:tr-mukachevo ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 95.0 .
+
+id:inv-sn02 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор SN-02"@uk ;
+    res:dependsOn id:tr-sniatyn ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-b01 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ B-01"@uk ;
+    res:dependsOn id:inv-b01 ;
+    res:installedAt id:sp-berehove ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 1700.0 ;
+    res:stateOfHealth 89.0 .
+
+id:pv-kl01 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ KL-01"@uk ;
+    res:dependsOn id:inv-kl01 ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2400.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-m01 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ M-01"@uk ;
+    res:dependsOn id:inv-m01 ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-m04 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ M-04"@uk ;
+    res:dependsOn id:inv-m04 ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 96.0 .
+
+id:pyr-b01 a res:Equipment,
+        res:Pyranometer,
+        res:Sensor ;
+    rdfs:label "Піранометр PYR-B01"@uk ;
+    res:installedAt id:sp-berehove ;
+    res:model "Kipp & Zonen SMP10" ;
+    res:observes id:pv-b01 .
+
+id:pyr-h01 a res:Equipment,
+        res:Pyranometer,
+        res:Sensor ;
+    rdfs:label "Піранометр PYR-H01"@uk ;
+    res:installedAt id:sp-halych ;
+    res:model "Kipp & Zonen SMP10" ;
+    res:observes id:pv-h01 .
+
+id:pyr-kl01 a res:Equipment,
+        res:Pyranometer,
+        res:Sensor ;
+    rdfs:label "Піранометр PYR-KL01"@uk ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "Kipp & Zonen SMP10" ;
+    res:observes id:pv-kl01 .
+
+id:pyr-m01 a res:Equipment,
+        res:Pyranometer,
+        res:Sensor ;
+    rdfs:label "Піранометр PYR-M01"@uk ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "Kipp & Zonen SMP10" ;
+    res:observes id:pv-m01 .
+
+id:pyr-sn01 a res:Equipment,
+        res:Pyranometer,
+        res:Sensor ;
+    rdfs:label "Піранометр PYR-SN01"@uk ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Kipp & Zonen SMP10" ;
+    res:observes id:pv-sn01 .
+
+id:tmp-k01 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K01"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k01 .
+
+id:tmp-k02 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K02"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k02 .
+
+id:tmp-k03 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K03"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k03 .
+
+id:tmp-k04 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K04"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k04 .
+
+id:tmp-k05 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K05"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k05 .
+
+id:tmp-k06 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K06"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k06 .
+
+id:tmp-k07 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K07"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k07 .
+
+id:tmp-k08 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K08"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k08 .
+
+id:tmp-r01 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R01"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r01 .
+
+id:tmp-r02 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R02"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r02 .
+
+id:tmp-r03 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R03"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r03 .
+
+id:tmp-r04 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R04"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r04 .
+
+id:tmp-r05 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R05"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r05 .
+
+id:tmp-r06 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R06"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r06 .
+
+id:tmp-r07 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R07"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r07 .
+
+id:tmp-r08 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-R08"@uk ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "PT100" ;
+    res:observes id:wt-r08 .
+
+id:tmp-s01 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-S01"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "PT100" ;
+    res:observes id:wt-s01 .
+
+id:tmp-s02 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-S02"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "PT100" ;
+    res:observes id:wt-s02 .
+
+id:tmp-s03 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-S03"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "PT100" ;
+    res:observes id:wt-s03 .
+
+id:tmp-s04 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-S04"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "PT100" ;
+    res:observes id:wt-s04 .
+
+id:tmp-s05 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-S05"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "PT100" ;
+    res:observes id:wt-s05 .
+
+id:tmp-s06 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-S06"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "PT100" ;
+    res:observes id:wt-s06 .
+
+id:tmp-sk01 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK01"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk01 .
+
+id:tmp-sk02 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK02"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk02 .
+
+id:tmp-sk03 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK03"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk03 .
+
+id:tmp-sk04 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK04"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk04 .
+
+id:tmp-sk05 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK05"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk05 .
+
+id:tmp-sk06 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK06"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk06 .
+
+id:tmp-sk07 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK07"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk07 .
+
+id:tmp-sk08 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-SK08"@uk ;
+    res:installedAt id:wf-skole ;
+    res:model "PT100" ;
+    res:observes id:wt-sk08 .
+
+id:tmp-u01 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-U01"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "PT100" ;
+    res:observes id:wt-u01 .
+
+id:tmp-u02 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-U02"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "PT100" ;
+    res:observes id:wt-u02 .
+
+id:tmp-u03 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-U03"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "PT100" ;
+    res:observes id:wt-u03 .
+
+id:tmp-u04 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-U04"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "PT100" ;
+    res:observes id:wt-u04 .
+
+id:tmp-u05 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-U05"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "PT100" ;
+    res:observes id:wt-u05 .
+
+id:tmp-u06 a res:Equipment,
+        res:Sensor,
+        res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-U06"@uk ;
+    res:installedAt id:wf-uzhok ;
+    res:model "PT100" ;
+    res:observes id:wt-u06 .
+
+id:wt-s02 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ S-02"@uk ;
+    res:dependsOn id:tr-sambir ;
+    res:hasPart id:gearbox-s02,
+        id:generator-s02,
+        id:rotor-s02 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 85.0 .
+
+id:wt-s04 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ S-04"@uk ;
+    res:dependsOn id:tr-sambir ;
+    res:hasPart id:gearbox-s04,
+        id:generator-s04,
+        id:rotor-s04 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 86.0 .
+
+id:wt-s05 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ S-05"@uk ;
+    res:dependsOn id:tr-sambir ;
+    res:hasPart id:gearbox-s05,
+        id:generator-s05,
+        id:rotor-s05 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 75.0 .
+
+id:wt-sk02 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-02"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk02,
+        id:generator-sk02,
+        id:rotor-sk02 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 97.0 .
+
+id:wt-sk03 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-03"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk03,
+        id:generator-sk03,
+        id:rotor-sk03 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 81.0 .
+
+id:wt-sk04 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-04"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk04,
+        id:generator-sk04,
+        id:rotor-sk04 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 90.0 .
+
+id:wt-sk05 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-05"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk05,
+        id:generator-sk05,
+        id:rotor-sk05 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 82.0 .
+
+id:wt-sk06 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-06"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk06,
+        id:generator-sk06,
+        id:rotor-sk06 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 90.0 .
+
+id:wt-sk07 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-07"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk07,
+        id:generator-sk07,
+        id:rotor-sk07 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 92.0 .
+
+id:wt-u05 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ U-05"@uk ;
+    res:dependsOn id:tr-uzhok ;
+    res:hasPart id:gearbox-u05,
+        id:generator-u05,
+        id:rotor-u05 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 91.0 .
+
+id:emp-kovalchuk a res:Employee ;
+    rdfs:label "Олег Ковальчук"@uk ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "інженер з ТО" .
+
+id:emp-savchuk a res:Employee ;
+    rdfs:label "Марія Савчук"@uk ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "інженер-аналітик" .
+
+id:grid-west a res:GridNode ;
+    rdfs:label "Вузол енергосистеми «Захід»"@uk ;
+    res:voltageKV 330 .
+
+id:inv-b02 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор B-02"@uk ;
+    res:dependsOn id:tr-berehove ;
+    res:installedAt id:sp-berehove ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 91.0 .
+
+id:inv-b06 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор B-06"@uk ;
+    res:dependsOn id:tr-berehove ;
+    res:installedAt id:sp-berehove ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 81.0 .
+
+id:inv-h01 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор H-01"@uk ;
+    res:dependsOn id:tr-halych ;
+    res:installedAt id:sp-halych ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 87.0 .
+
+id:inv-sn01 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор SN-01"@uk ;
+    res:dependsOn id:tr-sniatyn ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 94.0 .
+
+id:inv-sn04 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор SN-04"@uk ;
+    res:dependsOn id:tr-sniatyn ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 81.0 .
+
+id:inv-sn05 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор SN-05"@uk ;
+    res:dependsOn id:tr-sniatyn ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 95.0 .
+
+id:pv-sn01 a res:Equipment,
+        res:GeneratingUnit,
+        res:PVArray ;
+    rdfs:label "ФЕМ SN-01"@uk ;
+    res:dependsOn id:inv-sn01 ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "LONGi Hi-MO 5" ;
+    res:ratedPowerKW 2000.0 ;
+    res:stateOfHealth 89.0 .
+
+id:region-ivano-frankivsk a res:Region ;
+    rdfs:label "Івано-Франківська область"@uk .
+
+id:region-lviv a res:Region ;
+    rdfs:label "Львівська область"@uk .
+
+id:sub-ivano-frankivsk a res:Equipment,
+        res:Substation ;
+    rdfs:label "ПС «Івано-Франківськ»"@uk ;
+    res:dependsOn id:grid-west ;
+    res:model "ПС 110/35 кВ" ;
+    res:ratedPowerKW 80000.0 ;
+    res:stateOfHealth 86.0 .
+
+id:sub-lviv a res:Equipment,
+        res:Substation ;
+    rdfs:label "ПС «Львів-Західна»"@uk ;
+    res:dependsOn id:grid-west ;
+    res:model "ПС 110/35 кВ" ;
+    res:ratedPowerKW 80000.0 ;
+    res:stateOfHealth 95.0 .
+
+id:wt-k03 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-03"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k03,
+        id:generator-k03,
+        id:rotor-k03 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 71.0 .
+
+id:wt-k06 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-06"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k06,
+        id:generator-k06,
+        id:rotor-k06 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 96.0 .
+
+id:wt-r03 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-03"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r03,
+        id:generator-r03,
+        id:rotor-r03 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 92.0 .
+
+id:wt-r07 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-07"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r07,
+        id:generator-r07,
+        id:rotor-r07 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 93.0 .
+
+id:wt-s01 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ S-01"@uk ;
+    res:dependsOn id:tr-sambir ;
+    res:hasPart id:gearbox-s01,
+        id:generator-s01,
+        id:rotor-s01 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 88.0 .
+
+id:wt-s06 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ S-06"@uk ;
+    res:dependsOn id:tr-sambir ;
+    res:hasPart id:gearbox-s06,
+        id:generator-s06,
+        id:rotor-s06 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 83.0 .
+
+id:wt-sk01 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-01"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk01,
+        id:generator-sk01,
+        id:rotor-sk01 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 94.0 .
+
+id:wt-sk08 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ SK-08"@uk ;
+    res:dependsOn id:tr-skole ;
+    res:hasPart id:gearbox-sk08,
+        id:generator-sk08,
+        id:rotor-sk08 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-skole ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 84.0 .
+
+id:wt-u04 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ U-04"@uk ;
+    res:dependsOn id:tr-uzhok ;
+    res:hasPart id:gearbox-u04,
+        id:generator-u04,
+        id:rotor-u04 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 89.0 .
+
+id:inv-sn03 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор SN-03"@uk ;
+    res:dependsOn id:tr-sniatyn ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 78.0 .
+
+id:part-brush a res:SparePart ;
+    rdfs:label "Щітки генератора"@uk ;
+    res:unitCostEUR 120.0 .
+
+id:part-fan a res:SparePart ;
+    rdfs:label "Вентилятор охолодження"@uk ;
+    res:unitCostEUR 650.0 .
+
+id:part-pitch a res:SparePart ;
+    rdfs:label "Привід кута атаки"@uk ;
+    res:unitCostEUR 3100.0 .
+
+id:part-sensor a res:SparePart ;
+    rdfs:label "Датчик температури PT100"@uk ;
+    res:unitCostEUR 75.0 .
+
+id:region-zakarpattia a res:Region ;
+    rdfs:label "Закарпатська область"@uk .
+
+id:sub-zakarpattia a res:Equipment,
+        res:Substation ;
+    rdfs:label "ПС «Мукачево»"@uk ;
+    res:dependsOn id:grid-west ;
+    res:model "ПС 110/35 кВ" ;
+    res:ratedPowerKW 80000.0 ;
+    res:stateOfHealth 85.0 .
+
+id:tr-halych a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор СЕС «Галич-1»"@uk ;
+    res:dependsOn id:sub-ivano-frankivsk ;
+    res:installedAt id:sp-halych ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 89.0 .
+
+id:tr-mukachevo a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор СЕС «Мукачево»"@uk ;
+    res:dependsOn id:sub-zakarpattia ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 90.0 .
+
+id:wt-k01 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-01"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k01,
+        id:generator-k01,
+        id:rotor-k01 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 87.0 .
+
+id:wt-k07 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-07"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k07,
+        id:generator-k07,
+        id:rotor-k07 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 97.0 .
+
+id:inv-b01 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор B-01"@uk ;
+    res:dependsOn id:tr-berehove ;
+    res:installedAt id:sp-berehove ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 81.0 .
+
+id:inv-b05 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор B-05"@uk ;
+    res:dependsOn id:tr-berehove ;
+    res:installedAt id:sp-berehove ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 83.0 .
+
+id:inv-h04 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор H-04"@uk ;
+    res:dependsOn id:tr-halych ;
+    res:installedAt id:sp-halych ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 81.0 .
+
+id:inv-kl02 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор KL-02"@uk ;
+    res:dependsOn id:tr-kolomyia ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 89.0 .
+
+id:inv-sn06 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор SN-06"@uk ;
+    res:dependsOn id:tr-sniatyn ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 86.0 .
+
+id:part-bearing a res:SparePart ;
+    rdfs:label "Підшипник вихідного вала"@uk ;
+    res:unitCostEUR 2400.0 .
+
+id:part-fuse a res:SparePart ;
+    rdfs:label "Запобіжник DC 1500 В"@uk ;
+    res:unitCostEUR 60.0 .
+
+id:part-igbt a res:SparePart ;
+    rdfs:label "IGBT-модуль інвертора"@uk ;
+    res:unitCostEUR 1450.0 .
+
+id:tr-kolomyia a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор СЕС «Коломия»"@uk ;
+    res:dependsOn id:sub-ivano-frankivsk ;
+    res:installedAt id:sp-kolomyia ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 90.0 .
+
+id:wt-k04 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-04"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k04,
+        id:generator-k04,
+        id:rotor-k04 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 79.0 .
+
+id:wt-r04 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-04"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r04,
+        id:generator-r04,
+        id:rotor-r04 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 84.0 .
+
+id:co-halych-solar a res:EnergyCompany ;
+    rdfs:label "ТОВ «Галич Солар»"@uk ;
+    schema:taxID "42345678" .
+
+id:emp-kravets a res:Employee ;
+    rdfs:label "Петро Кравець"@uk ;
+    res:employedBy id:co-halych-solar ;
+    res:position "електромонтер" .
+
+id:emp-popovych a res:Employee ;
+    rdfs:label "Іван Попович"@uk ;
+    res:employedBy id:co-karpaty-energy ;
+    res:position "технік ВЕУ" .
+
+id:inv-b03 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор B-03"@uk ;
+    res:dependsOn id:tr-berehove ;
+    res:installedAt id:sp-berehove ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 92.0 .
+
+id:inv-h02 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор H-02"@uk ;
+    res:dependsOn id:tr-halych ;
+    res:installedAt id:sp-halych ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 62.0 .
+
+id:inv-m01 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор M-01"@uk ;
+    res:dependsOn id:tr-mukachevo ;
+    res:installedAt id:sp-mukachevo ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 99.0 .
+
+id:tr-berehove a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор СЕС «Берегове»"@uk ;
+    res:dependsOn id:sub-zakarpattia ;
+    res:installedAt id:sp-berehove ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 92.0 .
+
+id:tr-sambir a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор ВЕС «Самбірська»"@uk ;
+    res:dependsOn id:sub-lviv ;
+    res:installedAt id:wf-sambir ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 96.0 .
+
+id:tr-sniatyn a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор СЕС «Снятин»"@uk ;
+    res:dependsOn id:sub-ivano-frankivsk ;
+    res:installedAt id:sp-sniatyn ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 96.0 .
+
+id:tr-uzhok a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор ВЕС «Ужоцька»"@uk ;
+    res:dependsOn id:sub-zakarpattia ;
+    res:installedAt id:wf-uzhok ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 93.0 .
+
+id:wt-k02 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-02"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k02,
+        id:generator-k02,
+        id:rotor-k02 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 74.0 .
+
+id:wt-k05 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-05"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k05,
+        id:generator-k05,
+        id:rotor-k05 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 82.0 .
+
+id:wt-k08 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ K-08"@uk ;
+    res:dependsOn id:tr-karpatska ;
+    res:hasPart id:gearbox-k08,
+        id:generator-k08,
+        id:rotor-k08 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 93.0 .
+
+id:wt-r01 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-01"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r01,
+        id:generator-r01,
+        id:rotor-r01 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 97.0 .
+
+id:wt-r02 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-02"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r02,
+        id:generator-r02,
+        id:rotor-r02 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 98.0 .
+
+id:wt-r06 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-06"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r06,
+        id:generator-r06,
+        id:rotor-r06 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 83.0 .
+
+id:wt-r08 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-08"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r08,
+        id:generator-r08,
+        id:rotor-r08 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 92.0 .
+
+id:wt-s03 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ S-03"@uk ;
+    res:dependsOn id:tr-sambir ;
+    res:hasPart id:gearbox-s03,
+        id:generator-s03,
+        id:rotor-s03 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 90.0 .
+
+id:wt-u02 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ U-02"@uk ;
+    res:dependsOn id:tr-uzhok ;
+    res:hasPart id:gearbox-u02,
+        id:generator-u02,
+        id:rotor-u02 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 94.0 .
+
+id:wt-u06 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ U-06"@uk ;
+    res:dependsOn id:tr-uzhok ;
+    res:hasPart id:gearbox-u06,
+        id:generator-u06,
+        id:rotor-u06 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 73.0 .
+
+id:emp-lukach a res:Employee ;
+    rdfs:label "Михайло Лукач"@uk ;
+    res:employedBy id:co-karpaty-energy ;
+    res:position "електромонтер" .
+
+id:inv-h03 a res:Equipment,
+        res:Inverter ;
+    rdfs:label "Інвертор H-03"@uk ;
+    res:dependsOn id:tr-halych ;
+    res:installedAt id:sp-halych ;
+    res:model "Huawei SUN2000-330KTL" ;
+    res:ratedPowerKW 300.0 ;
+    res:stateOfHealth 85.0 .
+
+id:wt-u01 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ U-01"@uk ;
+    res:dependsOn id:tr-uzhok ;
+    res:hasPart id:gearbox-u01,
+        id:generator-u01,
+        id:rotor-u01 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 88.0 .
+
+id:co-karpaty-energy a res:EnergyCompany ;
+    rdfs:label "ТОВ «Карпати Енерджі»"@uk ;
+    schema:taxID "43456789" .
+
+id:co-zakhid-vde a res:EnergyCompany ;
+    rdfs:label "ТОВ «Захід ВДЕ»"@uk ;
+    schema:taxID "41234567" .
+
+id:emp-bilyk a res:Employee ;
+    rdfs:label "Софія Білик"@uk ;
+    res:employedBy id:co-karpaty-energy ;
+    res:position "диспетчер" .
+
+id:emp-boiko a res:Employee ;
+    rdfs:label "Андрій Бойко"@uk ;
+    res:employedBy id:co-halych-solar ;
+    res:position "технік СЕС" .
+
+id:tr-rakhiv a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор ВЕС «Рахівська»"@uk ;
+    res:dependsOn id:sub-zakarpattia ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 86.0 .
+
+id:tr-skole a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор ВЕС «Сколівська»"@uk ;
+    res:dependsOn id:sub-lviv ;
+    res:installedAt id:wf-skole ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 89.0 .
+
+id:wt-r05 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ R-05"@uk ;
+    res:dependsOn id:tr-rakhiv ;
+    res:hasPart id:gearbox-r05,
+        id:generator-r05,
+        id:rotor-r05 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-rakhiv ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 82.0 .
+
+id:emp-tkach a res:Employee ;
+    rdfs:label "Наталія Ткач"@uk ;
+    res:employedBy id:co-halych-solar ;
+    res:position "інженер СЕС" .
+
+id:tr-karpatska a res:Equipment,
+        res:Transformer ;
+    rdfs:label "Трансформатор ВЕС «Карпатська»"@uk ;
+    res:dependsOn id:sub-lviv ;
+    res:installedAt id:wf-karpatska ;
+    res:model "ТДН-63000/110" ;
+    res:ratedPowerKW 63000.0 ;
+    res:stateOfHealth 90.0 .
+
+id:sp-halych a res:PowerPlant,
+        res:SolarPlant ;
+    rdfs:label "СЕС «Галич-1»"@uk ;
+    res:commissioningDate "2020-05-20"^^xsd:date ;
+    res:installedCapacityMW 12.0 ;
+    res:locatedIn id:region-ivano-frankivsk ;
+    res:operatedBy id:co-halych-solar .
+
+id:sp-mukachevo a res:PowerPlant,
+        res:SolarPlant ;
+    rdfs:label "СЕС «Мукачево»"@uk ;
+    res:commissioningDate "2023-05-12"^^xsd:date ;
+    res:installedCapacityMW 8.0 ;
+    res:locatedIn id:region-zakarpattia ;
+    res:operatedBy id:co-karpaty-energy .
+
+id:wt-u03 a res:Equipment,
+        res:GeneratingUnit,
+        res:WindTurbine ;
+    rdfs:label "ВЕУ U-03"@uk ;
+    res:dependsOn id:tr-uzhok ;
+    res:hasPart id:gearbox-u03,
+        id:generator-u03,
+        id:rotor-u03 ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-uzhok ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 71.0 .
+
+id:emp-fedak a res:Employee ;
+    rdfs:label "Олена Федак"@uk ;
+    res:employedBy id:co-karpaty-energy ;
+    res:position "інженер з ТО" .
+
+id:sp-kolomyia a res:PowerPlant,
+        res:SolarPlant ;
+    rdfs:label "СЕС «Коломия»"@uk ;
+    res:commissioningDate "2022-07-01"^^xsd:date ;
+    res:installedCapacityMW 9.6 ;
+    res:locatedIn id:region-ivano-frankivsk ;
+    res:operatedBy id:co-halych-solar .
+
+id:part-oil a res:SparePart ;
+    rdfs:label "Мастило редукторне 20 л"@uk ;
+    res:unitCostEUR 180.0 .
+
+id:sp-berehove a res:PowerPlant,
+        res:SolarPlant ;
+    rdfs:label "СЕС «Берегове»"@uk ;
+    res:commissioningDate "2024-09-15"^^xsd:date ;
+    res:installedCapacityMW 10.2 ;
+    res:locatedIn id:region-zakarpattia ;
+    res:operatedBy id:co-karpaty-energy .
+
+id:sp-sniatyn a res:PowerPlant,
+        res:SolarPlant ;
+    rdfs:label "СЕС «Снятин»"@uk ;
+    res:commissioningDate "2024-08-01"^^xsd:date ;
+    res:installedCapacityMW 12.0 ;
+    res:locatedIn id:region-ivano-frankivsk ;
+    res:operatedBy id:co-halych-solar .
+
+id:wf-sambir a res:PowerPlant,
+        res:WindFarm ;
+    rdfs:label "ВЕС «Самбірська»"@uk ;
+    res:commissioningDate "2023-09-01"^^xsd:date ;
+    res:installedCapacityMW 25.2 ;
+    res:locatedIn id:region-lviv ;
+    res:operatedBy id:co-zakhid-vde .
+
+id:wf-uzhok a res:PowerPlant,
+        res:WindFarm ;
+    rdfs:label "ВЕС «Ужоцька»"@uk ;
+    res:commissioningDate "2024-04-10"^^xsd:date ;
+    res:installedCapacityMW 25.2 ;
+    res:locatedIn id:region-zakarpattia ;
+    res:operatedBy id:co-karpaty-energy .
+
+id:part-filter a res:SparePart ;
+    rdfs:label "Фільтр мастила"@uk ;
+    res:unitCostEUR 95.0 .
+
+id:part-cable a res:SparePart ;
+    rdfs:label "Кабель DC 6 мм², 50 м"@uk ;
+    res:unitCostEUR 210.0 .
+
+id:wf-rakhiv a res:PowerPlant,
+        res:WindFarm ;
+    rdfs:label "ВЕС «Рахівська»"@uk ;
+    res:commissioningDate "2025-06-01"^^xsd:date ;
+    res:installedCapacityMW 33.6 ;
+    res:locatedIn id:region-zakarpattia ;
+    res:operatedBy id:co-karpaty-energy .
+
+id:wf-skole a res:PowerPlant,
+        res:WindFarm ;
+    rdfs:label "ВЕС «Сколівська»"@uk ;
+    res:commissioningDate "2025-03-01"^^xsd:date ;
+    res:installedCapacityMW 33.6 ;
+    res:locatedIn id:region-lviv ;
+    res:operatedBy id:co-zakhid-vde .
+
+id:wf-karpatska a res:PowerPlant,
+        res:WindFarm ;
+    rdfs:label "ВЕС «Карпатська»"@uk ;
+    res:commissioningDate "2021-06-15"^^xsd:date ;
+    res:installedCapacityMW 52.8 ;
+    res:locatedIn id:region-lviv ;
+    res:operatedBy id:co-zakhid-vde .
+

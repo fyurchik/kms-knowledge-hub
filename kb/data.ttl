@@ -1,0 +1,175 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix id: <https://kms.lnu.edu.ua/fenyn/res/id/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res: <https://kms.lnu.edu.ua/fenyn/res#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+id:bess-k01 a res:BatteryStorage ;
+    rdfs:label "Накопичувач BESS-K01"@uk ;
+    res:capacityMWh 5.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Tesla Megapack 2" ;
+    res:ratedPowerKW 2500.0 ;
+    res:stateOfHealth 95.0 .
+
+id:emp-melnyk a res:Employee ;
+    rdfs:label "Ірина Мельник"@uk ;
+    foaf:name "Ірина Мельник" ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "оператор диспетчерського пункту" .
+
+id:ev-0002 a res:AlarmEvent ;
+    rdfs:label "Штормовий вітер K-01"@uk ;
+    res:affects id:wt-k01 ;
+    res:durationH 2.5 ;
+    res:occurredAt "2026-11-09T14:00:00"^^xsd:dateTime ;
+    res:severity 3 .
+
+id:ev-0003 a res:CurtailmentEvent ;
+    rdfs:label "Обмеження генерації S-01"@uk ;
+    res:affects id:wt-s01 ;
+    res:durationH 3.0 ;
+    res:occurredAt "2026-11-08T13:00:00"^^xsd:dateTime ;
+    res:severity 2 .
+
+id:m-0001 a res:Measurement ;
+    rdfs:label "Вимірювання 0001"@uk ;
+    res:measuredBy id:anm-k01 ;
+    res:observedAt "2026-11-09T08:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 12.4 .
+
+id:m-0002 a res:Measurement ;
+    rdfs:label "Вимірювання 0002"@uk ;
+    res:measuredBy id:anm-k01 ;
+    res:observedAt "2026-11-09T14:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 26.3 .
+
+id:m-0003 a res:Measurement ;
+    rdfs:label "Вимірювання 0003"@uk ;
+    res:measuredBy id:anm-s01 ;
+    res:observedAt "2026-11-09T08:00:00"^^xsd:dateTime ;
+    res:unit "м/с" ;
+    res:value 9.8 .
+
+id:m-0004 a res:Measurement ;
+    rdfs:label "Вимірювання 0004"@uk ;
+    res:measuredBy id:tmp-k02 ;
+    res:observedAt "2026-11-09T11:30:00"^^xsd:dateTime ;
+    res:unit "°C" ;
+    res:value 88.5 .
+
+id:mw-0001 a res:CorrectiveRepair ;
+    rdfs:label "Ремонт редуктора K-02"@uk ;
+    res:costEUR 8400.0 ;
+    res:performedBy id:emp-kovalchuk ;
+    res:targets id:wt-k02 ;
+    res:triggeredBy id:ev-0001 .
+
+id:mw-0002 a res:PlannedMaintenance ;
+    rdfs:label "Планове ТО K-01"@uk ;
+    res:costEUR 2100.0 ;
+    res:performedBy id:emp-kovalchuk ;
+    res:targets id:wt-k01 .
+
+id:rule-storm-stop a res:ControlRule ;
+    rdfs:label "Зупинка при штормовому вітрі"@uk ;
+    res:conditionText "швидкість вітру > 25 м/с протягом 10 с" ;
+    res:controls id:wt-k01,
+        id:wt-k02,
+        id:wt-s01 .
+
+id:anm-s01 a res:Anemometer ;
+    rdfs:label "Анемометр ANM-S01"@uk ;
+    res:installedAt id:wf-sambir ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-s01 .
+
+id:ev-0001 a res:FailureEvent ;
+    rdfs:label "Перегрів редуктора K-02"@uk ;
+    res:affects id:wt-k02 ;
+    res:documentedIn id:rec-0847 ;
+    res:durationH 14.0 ;
+    res:occurredAt "2026-11-09T11:32:00"^^xsd:dateTime ;
+    res:severity 4 .
+
+id:gearbox-k02 a res:Gearbox ;
+    rdfs:label "Редуктор K-02"@uk .
+
+id:rec-0847 a res:MaintenanceRecord ;
+    rdfs:label "Акт АПС-2026-0847"@uk .
+
+id:rotor-k01 a res:Rotor ;
+    rdfs:label "Ротор K-01"@uk .
+
+id:rotor-k02 a res:Rotor ;
+    rdfs:label "Ротор K-02"@uk .
+
+id:tmp-k02 a res:TemperatureSensor ;
+    rdfs:label "Термодатчик TMP-K02"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "PT100" ;
+    res:observes id:wt-k02 .
+
+id:anm-k01 a res:Anemometer ;
+    rdfs:label "Анемометр ANM-K01"@uk ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Thies First Class" ;
+    res:observes id:wt-k01 .
+
+id:emp-kovalchuk a res:Employee ;
+    rdfs:label "Олег Ковальчук"@uk ;
+    foaf:name "Олег Ковальчук" ;
+    res:employedBy id:co-zakhid-vde ;
+    res:position "інженер з технічного обслуговування" .
+
+id:region-lviv a res:Region ;
+    rdfs:label "Львівська область"@uk .
+
+id:wf-sambir a res:WindFarm ;
+    rdfs:label "ВЕС «Самбірська»"@uk ;
+    res:commissioningDate "2023-09-01T00:00:00"^^xsd:dateTime ;
+    res:installedCapacityMW 16.8 ;
+    res:locatedIn id:region-lviv ;
+    res:operatedBy id:co-zakhid-vde .
+
+id:wt-s01 a res:WindTurbine ;
+    rdfs:label "ВЕУ S-01"@uk ;
+    res:hubHeightM 112.0 ;
+    res:installedAt id:wf-sambir ;
+    res:model "Vestas V136-4.2" ;
+    res:ratedPowerKW 4200.0 ;
+    res:stateOfHealth 98.0 .
+
+id:co-zakhid-vde a res:EnergyCompany ;
+    rdfs:label "ТОВ «Захід ВДЕ»"@uk ;
+    schema:taxID "41234567" .
+
+id:wt-k01 a res:WindTurbine ;
+    rdfs:label "ВЕУ K-01"@uk ;
+    res:hasPart id:rotor-k01 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 96.0 .
+
+id:wt-k02 a res:WindTurbine ;
+    rdfs:label "ВЕУ K-02"@uk ;
+    res:hasPart id:gearbox-k02,
+        id:rotor-k02 ;
+    res:hubHeightM 115.0 ;
+    res:installedAt id:wf-karpatska ;
+    res:model "Siemens Gamesa SG 6.6-170" ;
+    res:ratedPowerKW 6600.0 ;
+    res:stateOfHealth 74.0 .
+
+id:wf-karpatska a res:WindFarm ;
+    rdfs:label "ВЕС «Карпатська»"@uk ;
+    res:commissioningDate "2021-06-15T00:00:00"^^xsd:dateTime ;
+    res:installedCapacityMW 33.0 ;
+    res:locatedIn id:region-lviv ;
+    res:operatedBy id:co-zakhid-vde .
+

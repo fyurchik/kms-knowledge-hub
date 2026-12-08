@@ -1,0 +1,301 @@
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf:   <http://xmlns.com/foaf/0.1/> .
+@prefix schema: <https://schema.org/> .
+@prefix dcterms:<http://purl.org/dc/terms/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dbr:    <http://dbpedia.org/resource/> .
+@prefix res:    <https://kms.lnu.edu.ua/fenyn/res#> .
+
+<https://kms.lnu.edu.ua/fenyn/res> a owl:Ontology ;
+    rdfs:label "Онтологія управління відновлюваними ресурсами"@uk ,
+               "Renewable Resource Management Ontology"@en ;
+    dcterms:creator "Фенин Ю.М., ФеІ-42" ;
+    dcterms:created "2026-11-10T00:00:00"^^xsd:dateTime ;
+    owl:versionInfo "1.1" .
+
+################################################################
+# ВЕРХНІЙ РІВЕНЬ
+################################################################
+res:PhysicalAsset a owl:Class ;
+    rdfs:label "Фізичний актив"@uk , "Physical asset"@en ;
+    rdfs:comment "Матеріальний об'єкт енергетичної інфраструктури"@uk .
+res:InformationObject a owl:Class ;
+    rdfs:label "Інформаційний об'єкт"@uk , "Information object"@en ;
+    rdfs:comment "Дані, документ або модель, що описують активи та їхній стан"@uk .
+res:Event a owl:Class ;
+    rdfs:label "Подія"@uk , "Event"@en ;
+    rdfs:comment "Зміна стану активу, що відбулася в момент часу"@uk .
+res:MaintenanceWork a owl:Class ; rdfs:subClassOf prov:Activity ;
+    rdfs:label "Роботи з обслуговування"@uk , "Maintenance work"@en ;
+    rdfs:comment "Діяльність персоналу з підтримання або відновлення працездатності обладнання"@uk .
+res:Employee a owl:Class ; rdfs:subClassOf foaf:Person ;
+    rdfs:label "Працівник"@uk , "Employee"@en ;
+    rdfs:comment "Особа, що працює в енергетичній компанії"@uk .
+res:EnergyCompany a owl:Class ; rdfs:subClassOf schema:Organization ;
+    rdfs:label "Енергетична компанія"@uk , "Energy company"@en ;
+    rdfs:comment "Організація, що експлуатує електростанції"@uk .
+res:Region a owl:Class ; rdfs:subClassOf schema:Place ;
+    rdfs:label "Регіон"@uk , "Region"@en ;
+    rdfs:comment "Адміністративно-територіальна одиниця розташування станції"@uk .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( res:PhysicalAsset res:InformationObject res:Event
+                 res:MaintenanceWork res:Employee res:EnergyCompany res:Region ) .
+
+################################################################
+# ФІЗИЧНІ АКТИВИ
+################################################################
+res:PowerPlant a owl:Class ; rdfs:subClassOf res:PhysicalAsset ;
+    rdfs:label "Електростанція"@uk , "Power plant"@en ;
+    rdfs:comment "Фізичний актив, що як комплекс перетворює відновлюваний ресурс на електроенергію"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:operatedBy ;
+                      owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                      owl:onClass res:EnergyCompany ] ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:locatedIn ;
+                      owl:someValuesFrom res:Region ] .
+res:WindFarm a owl:Class ; rdfs:subClassOf res:PowerPlant ;
+    rdfs:label "Вітрова електростанція"@uk , "Wind farm"@en ;
+    rdfs:comment "Електростанція, первинним ресурсом якої є енергія вітру"@uk ;
+    skos:exactMatch dbr:Wind_farm .
+res:SolarPlant a owl:Class ; rdfs:subClassOf res:PowerPlant ;
+    rdfs:label "Сонячна електростанція"@uk , "Solar power plant"@en ;
+    rdfs:comment "Електростанція, первинним ресурсом якої є сонячне випромінювання"@uk ;
+    skos:exactMatch dbr:Photovoltaic_power_station .
+res:WindFarm owl:disjointWith res:SolarPlant .
+
+res:Equipment a owl:Class ; rdfs:subClassOf res:PhysicalAsset ;
+    rdfs:label "Обладнання"@uk , "Equipment"@en ;
+    rdfs:comment "Фізичний актив, що виконує технологічну функцію на станції"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:installedAt ;
+                      owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                      owl:onClass res:PowerPlant ] .
+res:Component a owl:Class ; rdfs:subClassOf res:PhysicalAsset ;
+    rdfs:label "Вузол"@uk , "Component"@en ;
+    rdfs:comment "Складова частина обладнання, що самостійно не експлуатується"@uk .
+[] a owl:AllDisjointClasses ; owl:members ( res:PowerPlant res:Equipment res:Component ) .
+
+res:GeneratingUnit a owl:Class ; rdfs:subClassOf res:Equipment ;
+    rdfs:label "Генеруюча установка"@uk , "Generating unit"@en ;
+    rdfs:comment "Обладнання, що безпосередньо виробляє електроенергію"@uk .
+res:WindTurbine a owl:Class ; rdfs:subClassOf res:GeneratingUnit ;
+    rdfs:label "Вітрова турбіна"@uk , "Wind turbine"@en ;
+    rdfs:comment "Генеруюча установка, що перетворює кінетичну енергію вітру на електричну"@uk ;
+    skos:exactMatch dbr:Wind_turbine ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:hasPart ;
+                      owl:someValuesFrom res:Rotor ] ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:ratedPowerKW ;
+                      owl:cardinality "1"^^xsd:nonNegativeInteger ] .
+res:PVArray a owl:Class ; rdfs:subClassOf res:GeneratingUnit ;
+    rdfs:label "Фотоелектричний масив"@uk , "PV array"@en ;
+    rdfs:comment "Генеруюча установка з групи сонячних модулів, з'єднаних в одне коло"@uk ;
+    skos:exactMatch dbr:Photovoltaic_system .
+res:WindTurbine owl:disjointWith res:PVArray .
+res:Inverter a owl:Class ; rdfs:subClassOf res:Equipment ;
+    rdfs:label "Інвертор"@uk , "Inverter"@en ;
+    rdfs:comment "Обладнання, що перетворює постійний струм на змінний"@uk ;
+    skos:exactMatch dbr:Power_inverter .
+res:BatteryStorage a owl:Class ; rdfs:subClassOf res:Equipment ;
+    rdfs:label "Накопичувач енергії"@uk , "Battery storage"@en ;
+    rdfs:comment "Обладнання, що накопичує електроенергію для подальшої віддачі в мережу"@uk ;
+    skos:exactMatch dbr:Battery_energy_storage_system ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:capacityMWh ;
+                      owl:cardinality "1"^^xsd:nonNegativeInteger ] .
+res:Sensor a owl:Class ; rdfs:subClassOf res:Equipment ;
+    rdfs:label "Датчик"@uk , "Sensor"@en ;
+    rdfs:comment "Обладнання, що перетворює фізичну величину на вимірювальний сигнал"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:observes ;
+                      owl:someValuesFrom res:Equipment ] .
+res:Anemometer a owl:Class ; rdfs:subClassOf res:Sensor ;
+    rdfs:label "Анемометр"@uk , "Anemometer"@en ;
+    rdfs:comment "Датчик вимірювання швидкості вітру"@uk ; skos:exactMatch dbr:Anemometer .
+res:Pyranometer a owl:Class ; rdfs:subClassOf res:Sensor ;
+    rdfs:label "Піранометр"@uk , "Pyranometer"@en ;
+    rdfs:comment "Датчик вимірювання сумарної сонячної радіації"@uk ; skos:exactMatch dbr:Pyranometer .
+res:TemperatureSensor a owl:Class ; rdfs:subClassOf res:Sensor ;
+    rdfs:label "Термодатчик"@uk , "Temperature sensor"@en ;
+    rdfs:comment "Датчик вимірювання температури вузла обладнання"@uk .
+
+res:Rotor a owl:Class ; rdfs:subClassOf res:Component ;
+    rdfs:label "Ротор"@uk , "Rotor"@en ;
+    rdfs:comment "Обертовий вузол турбіни, що сприймає енергію повітряного потоку"@uk .
+res:Gearbox a owl:Class ; rdfs:subClassOf res:Component ;
+    rdfs:label "Редуктор"@uk , "Gearbox"@en ;
+    rdfs:comment "Вузол, що підвищує частоту обертання вала генератора"@uk .
+
+################################################################
+# ІНФОРМАЦІЙНІ ОБ'ЄКТИ
+################################################################
+res:Measurement a owl:Class ; rdfs:subClassOf res:InformationObject ;
+    rdfs:label "Вимірювання"@uk , "Measurement"@en ;
+    rdfs:comment "Інформаційний об'єкт зі значенням величини, зафіксованим датчиком у момент часу"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:measuredBy ;
+                      owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass res:Sensor ] ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:observedAt ;
+                      owl:cardinality "1"^^xsd:nonNegativeInteger ] .
+res:WeatherData a owl:Class ; rdfs:subClassOf res:InformationObject ;
+    rdfs:label "Метеодані"@uk , "Weather data"@en ;
+    rdfs:comment "Інформаційний об'єкт з прогнозованими параметрами атмосфери"@uk .
+res:Forecast a owl:Class ; rdfs:subClassOf res:InformationObject , prov:Entity ;
+    rdfs:label "Прогноз генерації"@uk , "Generation forecast"@en ;
+    rdfs:comment "Інформаційний об'єкт з оцінкою виробітку станції на заданий період"@uk ;
+    skos:closeMatch dbr:Wind_power_forecasting ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:basedOn ;
+                      owl:someValuesFrom res:WeatherData ] ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:forecastFor ;
+                      owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass res:PowerPlant ] .
+res:ControlRule a owl:Class ; rdfs:subClassOf res:InformationObject ;
+    rdfs:label "Правило керування"@uk , "Control rule"@en ;
+    rdfs:comment "Інформаційний об'єкт, що задає умову та дію для зміни режиму роботи обладнання"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:controls ;
+                      owl:someValuesFrom res:Equipment ] .
+res:MaintenanceRecord a owl:Class ; rdfs:subClassOf res:InformationObject ;
+    rdfs:label "Акт ремонту"@uk , "Maintenance record"@en ;
+    rdfs:comment "Документ, що фіксує несправність, причину та виконані роботи"@uk .
+
+################################################################
+# ПОДІЇ ТА РОБОТИ
+################################################################
+res:FailureEvent a owl:Class ; rdfs:subClassOf res:Event ;
+    rdfs:label "Відмова"@uk , "Failure event"@en ;
+    rdfs:comment "Подія втрати працездатності обладнання"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:affects ;
+                      owl:someValuesFrom res:Equipment ] .
+res:CurtailmentEvent a owl:Class ; rdfs:subClassOf res:Event ;
+    rdfs:label "Обмеження генерації"@uk , "Curtailment event"@en ;
+    rdfs:comment "Подія примусового зниження потужності за командою оператора системи"@uk ;
+    skos:closeMatch <http://dbpedia.org/resource/Curtailment_(electricity)> .
+res:AlarmEvent a owl:Class ; rdfs:subClassOf res:Event ;
+    rdfs:label "Аварійний сигнал"@uk , "Alarm event"@en ;
+    rdfs:comment "Подія перевищення допустимого значення контрольованої величини"@uk .
+[] a owl:AllDisjointClasses ; owl:members ( res:FailureEvent res:CurtailmentEvent res:AlarmEvent ) .
+
+res:PlannedMaintenance a owl:Class ; rdfs:subClassOf res:MaintenanceWork ;
+    rdfs:label "Планове ТО"@uk , "Planned maintenance"@en ;
+    rdfs:comment "Роботи з обслуговування, що виконуються за графіком"@uk .
+res:CorrectiveRepair a owl:Class ; rdfs:subClassOf res:MaintenanceWork ;
+    rdfs:label "Аварійний ремонт"@uk , "Corrective repair"@en ;
+    rdfs:comment "Роботи з обслуговування, спричинені відмовою"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:triggeredBy ;
+                      owl:someValuesFrom res:FailureEvent ] .
+res:PlannedMaintenance owl:disjointWith res:CorrectiveRepair .
+res:MaintenanceWork rdfs:subClassOf [ a owl:Restriction ; owl:onProperty res:targets ;
+                                      owl:someValuesFrom res:Equipment ] .
+
+################################################################
+# OBJECT PROPERTIES
+################################################################
+res:partOf a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "є частиною"@uk , "part of"@en ;
+    rdfs:domain res:PhysicalAsset ; rdfs:range res:PhysicalAsset .
+res:hasPart a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "має частину"@uk , "has part"@en ; owl:inverseOf res:partOf .
+res:installedAt a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf res:partOf ;
+    rdfs:label "встановлено на"@uk , "installed at"@en ;
+    rdfs:domain res:Equipment ; rdfs:range res:PowerPlant .
+res:locatedIn a owl:ObjectProperty ;
+    rdfs:label "розташована в"@uk , "located in"@en ;
+    rdfs:domain res:PowerPlant ; rdfs:range res:Region .
+res:operatedBy a owl:ObjectProperty ;
+    rdfs:label "експлуатується"@uk , "operated by"@en ;
+    rdfs:domain res:PowerPlant ; rdfs:range res:EnergyCompany .
+res:employedBy a owl:ObjectProperty ;
+    rdfs:label "працює в"@uk , "employed by"@en ;
+    rdfs:domain res:Employee ; rdfs:range res:EnergyCompany .
+res:observes a owl:ObjectProperty ;
+    rdfs:label "контролює"@uk , "observes"@en ;
+    rdfs:domain res:Sensor ; rdfs:range res:Equipment .
+res:measuredBy a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "виміряно датчиком"@uk , "measured by"@en ;
+    rdfs:domain res:Measurement ; rdfs:range res:Sensor .
+res:affects a owl:ObjectProperty ;
+    rdfs:label "стосується"@uk , "affects"@en ;
+    rdfs:domain res:Event ; rdfs:range res:Equipment .
+res:documentedIn a owl:ObjectProperty ;
+    rdfs:label "задокументовано в"@uk , "documented in"@en ;
+    rdfs:domain res:Event ; rdfs:range res:MaintenanceRecord .
+res:targets a owl:ObjectProperty ;
+    rdfs:label "виконується на"@uk , "targets"@en ;
+    rdfs:domain res:MaintenanceWork ; rdfs:range res:Equipment .
+res:performedBy a owl:ObjectProperty ;
+    rdfs:subPropertyOf prov:wasAssociatedWith ;
+    rdfs:label "виконав"@uk , "performed by"@en ;
+    rdfs:domain res:MaintenanceWork ; rdfs:range res:Employee .
+res:triggeredBy a owl:ObjectProperty ;
+    rdfs:label "спричинено"@uk , "triggered by"@en ;
+    rdfs:domain res:MaintenanceWork ; rdfs:range res:Event .
+res:forecastFor a owl:ObjectProperty ;
+    rdfs:label "прогноз для"@uk , "forecast for"@en ;
+    rdfs:domain res:Forecast ; rdfs:range res:PowerPlant .
+res:basedOn a owl:ObjectProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:label "побудовано на основі"@uk , "based on"@en ;
+    rdfs:domain res:Forecast ; rdfs:range res:WeatherData .
+res:controls a owl:ObjectProperty ;
+    rdfs:label "керує"@uk , "controls"@en ;
+    rdfs:domain res:ControlRule ; rdfs:range res:Equipment .
+
+################################################################
+# DATA PROPERTIES
+################################################################
+res:ratedPowerKW a owl:DatatypeProperty ;
+    rdfs:label "номінальна потужність, кВт"@uk , "rated power, kW"@en ;
+    rdfs:domain res:Equipment ; rdfs:range xsd:decimal .
+res:installedCapacityMW a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "встановлена потужність, МВт"@uk , "installed capacity, MW"@en ;
+    rdfs:domain res:PowerPlant ; rdfs:range xsd:decimal .
+res:commissioningDate a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "дата введення в експлуатацію"@uk , "commissioning date"@en ;
+    rdfs:domain res:PhysicalAsset ; rdfs:range xsd:dateTime .
+res:model a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "модель"@uk , "model"@en ;
+    rdfs:domain res:Equipment ; rdfs:range xsd:string .
+res:hubHeightM a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "висота башти, м"@uk , "hub height, m"@en ;
+    rdfs:domain res:WindTurbine ; rdfs:range xsd:decimal .
+res:stateOfHealth a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "технічний стан, %"@uk , "state of health, %"@en ;
+    rdfs:domain res:Equipment ; rdfs:range xsd:decimal .
+res:capacityMWh a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "ємність, МВт·год"@uk , "capacity, MWh"@en ;
+    rdfs:domain res:BatteryStorage ; rdfs:range xsd:decimal .
+res:value a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "значення"@uk , "value"@en ;
+    rdfs:domain res:Measurement ; rdfs:range xsd:decimal .
+res:unit a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "одиниця"@uk , "unit"@en ;
+    rdfs:domain res:Measurement ; rdfs:range xsd:string .
+res:observedAt a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "час вимірювання"@uk , "observed at"@en ;
+    rdfs:domain res:Measurement ; rdfs:range xsd:dateTime .
+res:windSpeedMS a owl:DatatypeProperty ;
+    rdfs:label "швидкість вітру, м/с"@uk , "wind speed, m/s"@en ;
+    rdfs:domain res:WeatherData ; rdfs:range xsd:decimal .
+res:forecastMWh a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "прогнозний виробіток, МВт·год"@uk , "forecast output, MWh"@en ;
+    rdfs:domain res:Forecast ; rdfs:range xsd:decimal .
+res:forecastDate a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "дата прогнозу"@uk , "forecast date"@en ;
+    rdfs:domain res:Forecast ; rdfs:range xsd:dateTime .
+res:occurredAt a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "час події"@uk , "occurred at"@en ;
+    rdfs:domain res:Event ; rdfs:range xsd:dateTime .
+res:severity a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "критичність (1–5)"@uk , "severity (1–5)"@en ;
+    rdfs:domain res:Event ; rdfs:range xsd:integer .
+res:durationH a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "тривалість, год"@uk , "duration, h"@en ;
+    rdfs:domain res:Event ; rdfs:range xsd:decimal .
+res:costEUR a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "вартість, EUR"@uk , "cost, EUR"@en ;
+    rdfs:domain res:MaintenanceWork ; rdfs:range xsd:decimal .
+res:conditionText a owl:DatatypeProperty ;
+    rdfs:label "умова спрацювання"@uk , "condition"@en ;
+    rdfs:domain res:ControlRule ; rdfs:range xsd:string .
+res:position a owl:DatatypeProperty ;
+    rdfs:label "посада"@uk , "position"@en ;
+    rdfs:domain res:Employee ; rdfs:range xsd:string .
