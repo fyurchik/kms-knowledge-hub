@@ -1,0 +1,23 @@
+digraph star {
+  graph [rankdir=LR, nodesep=0.35, ranksep=0.8, fontname="DejaVu Sans", bgcolor="white", pad=0.2];
+  node  [shape=plain, fontname="DejaVu Sans", fontsize=10];
+  edge  [color="#666666", arrowhead=none, penwidth=1.2];
+  f [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#257de0">
+    <TR><TD BGCOLOR="#257de0"><FONT COLOR="white"><B>fact_generation_hour</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><I>зерно: 1 станція × 1 година</I></TD></TR>
+    <TR><TD ALIGN="LEFT">PK/FK date_key, hour_key, plant_key</TD></TR>
+    <TR><TD ALIGN="LEFT" BGCOLOR="#eaf3fd">energy_mwh, forecast_mwh, imbalance_mwh,</TD></TR>
+    <TR><TD ALIGN="LEFT" BGCOLOR="#eaf3fd">revenue_uah, imbalance_cost_uah  [адитивні]</TD></TR>
+    <TR><TD ALIGN="LEFT" BGCOLOR="#fff6e0">available_mw  [напівадитивна]</TD></TR>
+    <TR><TD ALIGN="LEFT" BGCOLOR="#fdeee6">price_uah_mwh  [неадитивна]</TD></TR></TABLE>>];
+  d [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#999999">
+    <TR><TD BGCOLOR="#eeeeee"><B>dim_date</B></TD></TR><TR><TD ALIGN="LEFT">рік → квартал → місяць → день</TD></TR>
+    <TR><TD ALIGN="LEFT">season, is_weekend</TD></TR></TABLE>>];
+  h [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#999999">
+    <TR><TD BGCOLOR="#eeeeee"><B>dim_hour</B></TD></TR><TR><TD ALIGN="LEFT">тарифна зона → частина доби → година</TD></TR></TABLE>>];
+  p [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" COLOR="#00b894">
+    <TR><TD BGCOLOR="#00b894"><FONT COLOR="white"><B>dim_plant</B> (SCD2)</FONT></TD></TR>
+    <TR><TD ALIGN="LEFT">регіон → станція; тип, компанія, МВт</TD></TR>
+    <TR><TD ALIGN="LEFT">market_regime · valid_from · valid_to · is_current</TD></TR></TABLE>>];
+  d -> f; h -> f; f -> p;
+}
