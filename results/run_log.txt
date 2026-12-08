@@ -1,0 +1,8 @@
+оцінок: 921,398; навчання 905,806 (до 2021-06-01), тест 15,592
+фільмів-кандидатів: 12,136; тестових користувачів: 2,503
+popularity {'users': 2503, 'precision@5': 0.0109, 'recall@10': 0.0411, 'nDCG@10': 0.0264, 'coverage@10': 0.0021, 'novelty@10': 11.8923, 'seconds': 0.0, 'personalised_share': 0.0}
+content {'users': 2503, 'precision@5': 0.0032, 'recall@10': 0.0131, 'nDCG@10': 0.0084, 'coverage@10': 0.2627, 'novelty@10': 13.2969, 'seconds': 0.6, 'personalised_share': 0.7}
+graph {'users': 2503, 'precision@5': 0.007, 'recall@10': 0.0275, 'nDCG@10': 0.0172, 'coverage@10': 0.0761, 'novelty@10': 10.2264, 'seconds': 1.5, 'personalised_share': 0.7}
+холодні фільми: {'new_item_share_of_relevant_test_pairs': 0.3597111913357401, 'never_seen_item_share': 0.3188447653429603, 'new_items_relevant': 459, 'users_with_relevant_new_item_and_profile': 1008, 'content_hit@10_among_new_items': 0.10615079365079365, 'random_hit@10_among_new_items': 0.0429078989373043}
+концентрація: {'popularity': {'share_top1pct_items': 0.0, 'gini_exposure': 0.9991276322072049}, 'content': {'share_top1pct_items': 0.036835797043547745, 'gini_exposure': 0.9340434194852795}, 'graph': {'share_top1pct_items': 0.4278465840990811, 'gini_exposure': 0.9936637406239737}}
+{"duplicate_movie_rows_removed": 5, "dataset": "MovieTweetings latest (GitHub sidooms/MovieTweetings)", "ratings": 921398, "train": 905806, "test": 15592, "split": "2021-06-01", "test_end": "2021-11-24", "like_threshold": 7, "relevance_threshold": 8, "candidates": 12136, "min_item_ratings": 5, "eval_users": 2503, "beta": 0.0, "bucket_sizes": {"1–5": 719, "0 (новий)": 703, "6–20": 630, "> 20": 451}}

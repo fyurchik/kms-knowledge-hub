@@ -1,0 +1,30 @@
+{
+ "validation": "2021-01-01 \u2026 2021-06-01",
+ "grid": [
+  {
+   "beta": 0.0,
+   "nDCG@10": 0.0164,
+   "precision@5": 0.0061,
+   "coverage@10": 0.0768
+  },
+  {
+   "beta": 0.25,
+   "nDCG@10": 0.0161,
+   "precision@5": 0.0059,
+   "coverage@10": 0.1701
+  },
+  {
+   "beta": 0.5,
+   "nDCG@10": 0.0135,
+   "precision@5": 0.0042,
+   "coverage@10": 0.3033
+  },
+  {
+   "beta": 0.75,
+   "nDCG@10": 0.0081,
+   "precision@5": 0.0019,
+   "coverage@10": 0.3494
+  }
+ ],
+ "best_beta": 0.0
+}

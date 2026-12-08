@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "duplicate_movie_rows_removed": 5,
+  "dataset": "MovieTweetings latest (GitHub sidooms/MovieTweetings)",
+  "ratings": 921398,
+  "train": 905806,
+  "test": 15592,
+  "split": "2021-06-01",
+  "test_end": "2021-11-24",
+  "like_threshold": 7,
+  "relevance_threshold": 8,
+  "candidates": 12136,
+  "min_item_ratings": 5,
+  "eval_users": 2503,
+  "beta": 0.5,
+  "bucket_sizes": {
+   "1–5": 719,
+   "0 (новий)": 703,
+   "6–20": 630,
+   "> 20": 451
+  }
+ },
+ "overall": {
+  "popularity": {
+   "users": 2503,
+   "precision@5": 0.01094686376348382,
+   "recall@10": 0.041112086119031395,
+   "nDCG@10": 0.02640910163461261,
+   "coverage@10": 0.002059986816084377,
+   "novelty@10": 11.89229274541679,
+   "seconds": 0.0,
+   "personalised_share": 0.0
+  },
+  "content": {
+   "users": 2503,
+   "precision@5": 0.0031961646024770275,
+   "recall@10": 0.013077585431812989,
+   "nDCG@10": 0.008364590589566087,
+   "coverage@10": 0.26268951878707975,
+   "novelty@10": 13.296904215495797,
+   "seconds": 0.6,
+   "personalised_share": 0.699960047942469
+  },
+  "graph": {
+   "users": 2503,
+   "precision@5": 0.006632041550139833,
+   "recall@10": 0.02687258213250435,
+   "nDCG@10": 0.017097212161222012,
+   "coverage@10": 0.287574159525379,
+   "novelty@10": 12.637692877971991,
+   "seconds": 1.5,
+   "personalised_share": 0.699960047942469
+  }
+ },
+ "cold_items": {
+  "new_item_share_of_relevant_test_pairs": 0.3597111913357401,
+  "never_seen_item_share": 0.3188447653429603,
+  "new_items_relevant": 459,
+  "users_with_relevant_new_item_and_profile": 1008,
+  "content_hit@10_among_new_items": 0.10615079365079365,
+  "random_hit@10_among_new_items": 0.0429078989373043
+ },
+ "concentration": {
+  "popularity": {
+   "share_top1pct_items": 0.0,
+   "gini_exposure": 0.9991276322072049
+  },
+  "content": {
+   "share_top1pct_items": 0.036835797043547745,
+   "gini_exposure": 0.9340434194852795
+  },
+  "graph": {
+   "share_top1pct_items": 0.1208549740311626,
+   "gini_exposure": 0.9425360233507529
+  }
+ },
+ "example": {
+  "user": 117,
+  "history_liked_sample": [
+   "The Invisible Man (2020)",
+   "Elysium (2013)",
+   "Hell House LLC (2015)",
+   "Good Boys (2019)",
+   "The Night (2020)"
+  ],
+  "test_relevant": [
+   "Silver Linings Playbook (2012)"
+  ],
+  "popularity": [
+   "Soul (2020)",
+   "Zack Snyder's Justice League (2021)",
+   "The Father (2020)",
+   "Nobody (2021)",
+   "Kimetsu no Yaiba: Mugen Ressha-Hen (2020)"
+  ],
+  "content": [
+   "The Thinning (2016)",
+   "Cell (2016)",
+   "The Day (2011)",
+   "Rammbock: Berlin Undead (2010)",
+   "Feral (2017)"
+  ],
+  "graph": [
+   "Gundala (2019)",
+   "Maximum Overdrive (1986)",
+   "Abominable (2019)",
+   "Trapped (2002)",
+   "Love and Monsters (2020)"
+  ]
+ }
+}
